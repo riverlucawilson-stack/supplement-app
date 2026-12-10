@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 49.95            # Vitacost: "15.9 oz (450 g)", $49.95
+    price_usd: 49.95       # re-read 2026-12-10: Regular $49.95; Add to cart, max 12; 90 servings, 450 g
     servings: 90
     url: https://www.vitacost.com/products/prohealth-longevity-longevity-creatine-pure-powder-15-9-oz-450-g-137865
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 49.95 }
     # No rating: the page shows a star breakdown but no printed average or total.
     entered_by: claude
 

@@ -23,10 +23,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 18.92            # sale price, 100 vegetable capsules
+    price_usd: 18.92       # re-read 2026-12-10: "Regular price $18.92" "Sale price $18.92"; Add to cart
     servings: 100
     url: https://www.vitacost.com/products/solgar-b-complex-100-100-vegetable-capsules-19437
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 18.92 }
     entered_by: claude
 
 certifications: []              # MISSING: not checked on a certifier's site (Vitacost lists Non-GMO and Certified Gluten Free claims only; those are not tracked programs)

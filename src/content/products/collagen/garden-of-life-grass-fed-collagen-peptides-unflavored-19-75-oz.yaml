@@ -26,14 +26,8 @@ photos:
     date_checked: 2026-11-05
     entered_by: claude
 
-prices:
-  - retailer: Vitacost
-    price_usd: 32.89            # vitacost.com: $32.89, 19.75 oz (560 g)
-    servings: 28
-    url: https://www.vitacost.com/products/garden-of-life-grass-fed-collagen-peptides-unflavored-19-75-oz-560-g-86837
-    date_checked: 2026-11-05
-    entered_by: claude
-    # MISSING: rating. Page shows only a star breakdown (662 reviews), no stated average.
+prices: []
+  # Removed 2026-12-10 (price unclear): Vitacost https://www.vitacost.com/products/garden-of-life-grass-fed-collagen-peptides-unflavored-19-75-oz-560-g-86837 — page said: Regular price $32.89; title 19.75 oz (560 g); variant options listed as 280 g — $32.89 and 280 g — $19.59
 
 # MISSING: certification. The page mentions "NSF Certified Gluten Free" (a brand/retailer claim); no certifier site checked, so nothing recorded.
 certifications: []

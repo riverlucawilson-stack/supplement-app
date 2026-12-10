@@ -34,10 +34,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 12.78            # regular and sale both $12.78
+    price_usd: 11.5        # re-read 2026-12-10: "Regular price $11.50" "Sale price $11.50"; Add to cart
     servings: 130               # 130 tablets at 1 per day
     url: https://www.vitacost.com/products/nature-made-multi-130-tablets-40426
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 12.78 }
     entered_by: claude
 
 # MISSING: USP Verified. The Vitacost page shows a "USP Verified" claim but links to no listing. The USP search

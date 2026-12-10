@@ -28,10 +28,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 47.00            # vitacost.com: sale price $47.00 (regular price also $47.00), 20 oz (567 g)
+    price_usd: 47          # re-read 2026-12-10: Regular price $47.00; Sale price $47.00; Add to cart
     servings: 28
     url: https://www.vitacost.com/products/vital-proteins-collagen-peptides-unflavored-20-oz-567-g-71356
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 47 }
     entered_by: claude
     # MISSING: rating. Page shows 3,617 ratings as a star breakdown but states no average.
 

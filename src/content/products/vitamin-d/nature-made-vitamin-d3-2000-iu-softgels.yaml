@@ -16,16 +16,20 @@ dose:
 
 prices:
   - retailer: Fred Meyer
-    price_usd: 24.99            # fredmeyer.com: "$24.99"; page also shows a "Buy 1, Get 1 Free" sale (not applied)
+    price_usd: 24.99       # re-read 2026-12-10: "$24.99/each"; Pickup Available; Delivery Unavailable
     servings: 250
     url: https://www.fredmeyer.com/p/nature-made-vitamin-d3-softgels-50mcg/0003160402678
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 24.99 }
     entered_by: claude
   - retailer: Harris Teeter
-    price_usd: 25.99            # harristeeter.com: "$25.99" (a BOGO sale is also shown; not applied)
+    price_usd: 25.99       # re-read 2026-12-10: "$25.99$25.99"; Sale tag BUY 1 GET 1 FREE; Pickup available
     servings: 250
     url: https://harristeeter.com/p/nature-made-vitamin-d3-2000iu-softgels/0003160402678
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 25.99 }
     entered_by: claude
 
 # MISSING: USP Verified listing. Nature Made is known to carry the USP mark on some

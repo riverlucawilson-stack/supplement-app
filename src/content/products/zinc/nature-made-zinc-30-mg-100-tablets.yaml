@@ -24,10 +24,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 5.23             # vitacost.com: sale price $5.23 (regular price also $5.23), 100 tablets
+    price_usd: 5.23        # re-read 2026-12-10: "Regular price $5.23" "Sale price $5.23"; Add to cart
     servings: 100
     url: https://www.vitacost.com/products/nature-made-zinc-30-mg-100-tablets-70864
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 5.23 }
     entered_by: claude
     # MISSING: rating. Page shows 119 ratings as a star breakdown but states no average.
 

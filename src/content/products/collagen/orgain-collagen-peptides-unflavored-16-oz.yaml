@@ -29,19 +29,23 @@ photos:
 
 prices:
   - retailer: Target
-    price_usd: 21.49            # target.com: $21.49 (was $23.99), 16 oz
+    price_usd: 23.99       # re-read 2026-12-10: $21.49 was $23.99; New lower price; In Stock; sale $21.49
     servings: 22
     url: https://www.target.com/p/orgain-collagen-peptide-powder-16oz/-/A-75668450
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 21.49 }
     entered_by: claude
     rating:
       stars: 4.4                # target.com: 4.4 out of 5
       count: 835
   - retailer: Walmart
-    price_usd: 23.88            # walmart.com: $23.88, 16 oz, serving size 20 g, 22 servings
+    price_usd: 23.88       # re-read 2026-12-10: Current price is $23.88$1.49/oz; Arrives today; Sold and shipped by Walmart.com
     servings: 22
     url: https://www.walmart.com/ip/597718861
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 23.88 }
     entered_by: claude
     rating:
       stars: 4.6                # walmart.com: 4.6 out of 5

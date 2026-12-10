@@ -16,13 +16,8 @@ dose:
   total_omega3_per_serving_mg: 1055   # Vitacost "Total Omega-3 Fatty Acids as TG"
   servings_per_container: 120   # Vitacost page
 
-prices:
-  - retailer: Vitacost
-    price_usd: 40.67            # regular and sale both $40.67; 120 softgels
-    servings: 120
-    url: https://www.vitacost.com/products/sports-research-omega-3-fish-oil-triple-strength-120-softgels-109322
-    date_checked: 2026-10-22
-    entered_by: claude
+prices: []
+  # Removed 2026-12-10 (not buyable): Vitacost https://www.vitacost.com/products/sports-research-omega-3-fish-oil-triple-strength-120-softgels-109322 — page said: Regular $54.97 (Sale label); "Temporarily unavailable." 120 softgels
 
 # MISSING: certification. The Vitacost page lists "IFOS" among badges, but that is a retailer/brand claim. No link to certifications.nutrasource.ca was found on pages read, so none entered.
 certifications: []

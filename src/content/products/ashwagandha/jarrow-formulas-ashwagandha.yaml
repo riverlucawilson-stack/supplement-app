@@ -27,16 +27,20 @@ photos:
 
 prices:
   - retailer: Jarrow Formulas
-    price_usd: 24.99                # page: 120 veggie capsules, $24.99 ("Sale")
+    price_usd: 24.99       # re-read 2026-12-10: $24.99 labeled Sale; 300 mg / 120 Veggie Caps / 2 Months Supply
     servings: 120
     url: https://jarrow.com/products/ashwagandha-300-mg-120-veggie-caps
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 24.99 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 22.93                # page: "Jarrow Formulas, Ashwagandha, 300 mg, 120 Veggie Capsules", $22.93
+    price_usd: 22.93       # re-read 2026-12-10: Regular price $22.93 / Sale price $22.93; Total servings 120 count
     servings: 120
     url: https://www.vitacost.com/jarrow-formulas-ashwagandha-withania-somnifera
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 22.93 }
     entered_by: claude
   - retailer: Target
     price_usd: 26.83                # page: "$26.83 when purchased online", Package Quantity: 120

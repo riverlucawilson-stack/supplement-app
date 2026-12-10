@@ -30,10 +30,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 84.30            # vitacost.com: $84.30, 100 capsules (the 20-count option is $19.99), Add to cart shown. (A search-results view of this page said "Temporarily unavailable"; the product page itself showed Add to cart. CHECK.)
+    price_usd: 84.3        # re-read 2026-12-09: "Regular price $84.30" "Sale price $84.30"; Add to cart
     servings: 50
     url: https://www.vitacost.com/products/florastor-dual-action-probiotic-supplement-100-vegetarian-capsules-250-mg-per-capsule-157609
-    date_checked: 2026-11-05
+    date_checked: 2026-12-09
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 84.3 }
     entered_by: claude
     # MISSING: rating. The page shows only a star breakdown (13 ratings), no stated average.
 

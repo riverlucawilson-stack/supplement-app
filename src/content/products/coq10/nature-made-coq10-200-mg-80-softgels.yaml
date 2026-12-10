@@ -16,10 +16,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 40.74            # vitacost.com: sale price $40.74 (regular price also $40.74), 80 softgels
+    price_usd: 40.74       # re-read 2026-12-10: Regular price $40.74; Sale price $40.74; Add to cart
     servings: 80
     url: https://www.vitacost.com/products/nature-made-coq10-200-mg-80-softgels-76904
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 40.74 }
     entered_by: claude
     # MISSING: rating. Page shows only a star breakdown, no average and no labeled count.
 

@@ -27,10 +27,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 32.99            # regular; page showed regular and sale both $32.99
+    price_usd: 35.47       # re-read 2026-12-10: "Regular price $35.47" "Sale price $35.47"; Add to cart
     servings: 20
     url: https://www.vitacost.com/products/orgain-organic-protein-powder-creamy-chocolate-fudge-2-03-lb-920-g-69268
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 32.99 }
     entered_by: claude
   - retailer: Target
     price_usd: 30.99            # one price shown, listed "In Stock", no sale price shown

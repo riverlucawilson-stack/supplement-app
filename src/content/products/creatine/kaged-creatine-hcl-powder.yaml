@@ -22,20 +22,14 @@ photos:
     entered_by: claude
 
 prices:
-  - retailer: Kaged
-    price_usd: 24.99            # .js: "75 Servings / Unflavored" 2499 cents
-    servings: 75
-    url: https://www.kaged.com/products/creatine-hcl
-    date_checked: 2026-10-20
-    rating:                     # page: "Overall rating: 4.8335137 / 5 from 925 reviews" (all versions)
-      stars: 4.8
-      count: 925
-    entered_by: claude
+  # Removed 2026-12-10 (price unclear): Kaged https://www.kaged.com/products/creatine-hcl — page said: Regular Price:$24.99 (card) / Sale price $24.99 (page) / Sale Price:$19.99 (card); 4.8345866 / 5 from 931 reviews
   - retailer: Vitacost
-    price_usd: 27.20            # "Kaged, Creatine HCl, Unflavored, 1.98 oz (56.25 g)" $27.20
+    price_usd: 27.2        # re-read 2026-12-10: Regular price $27.20 USD; Sale price $27.20 USD; Add to cart
     servings: 75
     url: https://www.vitacost.com/products/kaged-creatine-hcl-unflavored-1-98-oz-56-25-g-126238
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 27.2 }
     entered_by: claude
 
 certifications:

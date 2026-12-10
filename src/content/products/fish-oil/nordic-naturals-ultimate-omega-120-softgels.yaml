@@ -26,10 +26,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 45.86            # one price shown, no sale marking; 120 count
+    price_usd: 45.86       # re-read 2026-12-10: Regular $45.86 (Sale tag same); Add to cart max 12; 120 soft gels
     servings: 60                # 120 softgels / 2 per serving
     url: https://www.vitacost.com/products/nordic-naturals-ultimate-omega-great-lemon-120-soft-gels-640-mg-per-soft-gel-4200
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 45.86 }
     entered_by: claude
 
 # NOT ENTERED as a certification (Claude's decision, 2026-10-22): the only readable IFOS report,

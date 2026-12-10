@@ -16,10 +16,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 18.97            # vitacost.com: "Regular price" $18.97 for 60 softgels
+    price_usd: 18.97       # re-read 2026-12-10: "Regular price $18.97" "Sale price $18.97"; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/sports-research-vitamin-k2-plant-based-100-mcg-60-veggie-softgels-72733
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 18.97 }
     entered_by: claude
 
 # MISSING/CHECK: certification. nsfsport.com results list showed the Sports Research brand but no products

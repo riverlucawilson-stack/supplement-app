@@ -22,41 +22,25 @@ photos:
     entered_by: claude
 
 prices:
-  - retailer: Organic India
-    price_usd: 19.99                # .js: "60 ct. bottle", 1999 (60 caps / 2 = 30 servings)
-    servings: 30
-    url: https://shop.organicindiausa.com/products/ashwagandha
-    date_checked: 2026-10-21
-    entered_by: claude
-  - retailer: Organic India
-    price_usd: 26.99                # .js: "90 ct. bottle", 2699 (45 servings)
-    servings: 45
-    url: https://shop.organicindiausa.com/products/ashwagandha
-    date_checked: 2026-10-21
-    entered_by: claude
-  - retailer: Organic India
-    price_usd: 43.99                # .js: "180 ct. bottle", 4399 (90 servings)
-    servings: 90
-    url: https://shop.organicindiausa.com/products/ashwagandha
-    date_checked: 2026-10-21
-    entered_by: claude
-  - retailer: Organic India
-    price_usd: 49.99                # .js: "320 ct. bottle", 4999 (160 servings)
-    servings: 160
-    url: https://shop.organicindiausa.com/products/ashwagandha
-    date_checked: 2026-10-21
-    entered_by: claude
+  # Removed 2026-12-10 (price unclear): Organic India https://shop.organicindiausa.com/products/ashwagandha — page said: Size options 320 ct., 180 ct., 90 ct., 60 ct. bottle; "$37.49 $49.99" near top; "$49.99" and "$42.49 Monthly Subscriptio
+  # Removed 2026-12-10 (price unclear): Organic India https://shop.organicindiausa.com/products/ashwagandha — page said: Size options 320 ct., 180 ct., 90 ct., 60 ct. bottle; "$37.49 $49.99" near top; "$49.99" and "$42.49 Monthly Subscriptio
+  # Removed 2026-12-10 (price unclear): Organic India https://shop.organicindiausa.com/products/ashwagandha — page said: Size options 320 ct., 180 ct., 90 ct., 60 ct. bottle; "$37.49 $49.99" near top; "$49.99" and "$42.49 Monthly Subscriptio
+  # Removed 2026-12-10 (price unclear): Organic India https://shop.organicindiausa.com/products/ashwagandha — page said: Size options 320 ct., 180 ct., 90 ct., 60 ct. bottle; "$37.49 $49.99" near top; "$49.99" and "$42.49 Monthly Subscriptio
   - retailer: Vitacost
-    price_usd: 23.68                # page: "Organic India, Ashwagandha, 90 Vegetarian Caps", $23.68
+    price_usd: 23.68       # re-read 2026-12-10: Regular price $23.68 / Sale price $23.68 20%off; 90 count
     servings: 45
     url: https://www.vitacost.com/products/organic-india-ashwagandha-90-vegetarian-caps-400-mg-per-capsule-24627
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 23.68 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 35.01                # page: "... 180 Vegetarian Caps", $35.01; panel: 90 servings
+    price_usd: 35.01       # re-read 2026-12-10: Regular price $35.01 / Sale price $35.01; 180 count
     servings: 90
     url: https://www.vitacost.com/products/organic-india-ashwagandha-180-vegetarian-caps-400-mg-per-capsule-90447
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 35.01 }
     entered_by: claude
 # No ratings: the brand page shows no average or count; Vitacost shows a breakdown but no average.
 

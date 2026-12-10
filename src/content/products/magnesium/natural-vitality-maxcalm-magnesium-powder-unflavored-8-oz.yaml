@@ -19,10 +19,12 @@ dose:
 
 prices:
   - retailer: Swanson Vitamins
-    price_usd: 20.24            # swansonvitamins.com one-time price, 8 oz
+    price_usd: 20.24       # re-read 2026-12-10: $20.24 one-time ($0.36/serving); Add to Cart; 8 oz, ~57 servings
     servings: 57
     url: https://www.swansonvitamins.com/p/natural-vitality-calm-original-unflavored-350-mg-8-oz-pwdr
-    date_checked: 2026-10-24
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-24, price_usd: 20.24 }
     entered_by: claude
     rating:
       stars: 4.8

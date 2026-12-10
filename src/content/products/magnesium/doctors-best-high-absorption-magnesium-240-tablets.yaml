@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 23.99            # vitacost.com: $23.99 for 240 tablets (page also lists a 120-count at $13.99)
+    price_usd: 23.99       # re-read 2026-12-10: Regular $23.99 (Sale tag same); Add to cart max 12; 240 tablets
     servings: 120
     url: https://www.vitacost.com/products/doctor-s-best-high-absorption-magnesium-lysinate-glycinate-chelated-albion-traacs-240-tablets-100-mg-per-tablet-16567
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 23.99 }
     entered_by: claude
   - retailer: Target
     price_usd: 15.99            # target.com: $15.99 for the 120-tablet bottle; 60 servings per its page (serving size not stated on Target; 200 mg per serving matches Vitacost)

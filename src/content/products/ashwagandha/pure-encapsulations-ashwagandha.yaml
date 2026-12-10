@@ -24,16 +24,20 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 29.00                # page: "Pure Encapsulations, Ashwagandha, 60 Capsules", $29.00
+    price_usd: 29          # re-read 2026-12-10: Regular price $29.00 / Sale price $29.00; Total servings 60 count
     servings: 60
     url: https://www.vitacost.com/products/pure-encapsulations-ashwagandha-60-capsules-500-mg-per-capsule-145656
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 29 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 52.00                # page: "... 120 Capsules (500 mg per Capsule)", $52.00
+    price_usd: 52          # re-read 2026-12-10: Regular price $52.00 / Sale price $52.00 Sale badge; 120 count
     servings: 120
     url: https://www.vitacost.com/products/pure-encapsulations-ashwagandha-120-capsules-500-mg-per-capsule-145655
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 52 }
     entered_by: claude
 # No ratings: Vitacost prints star breakdowns but no average.
 # The brand's own product page didn't come up in a search, so no brand price was added.

@@ -26,10 +26,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 27.97            # "Sale" label shown but regular and sale price are both $27.97; 60 count
+    price_usd: 27.97       # re-read 2026-12-09: Regular $27.97 (Sale tag same); Add to cart max 12; 60 softgels, 30 servings
     servings: 30                # 60 softgels / 2 per serving
     url: https://www.vitacost.com/products/sports-research-vegan-omega-3-60-veggie-softgels-99942
-    date_checked: 2026-11-05
+    date_checked: 2026-12-09
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 27.97 }
     entered_by: claude
     # Vitacost: 596 ratings, no stated average (not entered). Target page (https://target.com/p/sports-research-vegan-omega-3-60-veggie-softgels/-/A-82450235) showed $29.95, 4.5 stars / 10 reviews but no Supplement Facts panel, so not entered as a price here.
 

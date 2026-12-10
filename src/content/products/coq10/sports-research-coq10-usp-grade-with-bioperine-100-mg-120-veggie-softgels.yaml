@@ -17,10 +17,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 28.97            # vitacost.com: sale price $28.97 (regular price also $28.97), 120 veggie softgels
+    price_usd: 28.97       # re-read 2026-12-10: Regular price $28.97; Sale price $28.97; Add to cart
     servings: 120
     url: https://www.vitacost.com/products/sports-research-coq10-usp-grade-with-bioperine-120-veggie-softgels-90291
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 28.97 }
     entered_by: claude
     # MISSING: rating. Page shows a star breakdown (194 ratings) but no average, so none recorded.
 

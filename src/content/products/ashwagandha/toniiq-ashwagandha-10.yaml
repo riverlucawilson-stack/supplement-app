@@ -34,25 +34,31 @@ photos:
 
 prices:
   - retailer: Toniiq
-    price_usd: 24.97            # .js "Default Title" $24.97; page: 1 bottle (90 capsules) $24.97
+    price_usd: 24.97       # re-read 2026-12-10: One-Time Purchase, 1 Bottle $24.97 (shown as sale price); Ashwagandha 10% - 90 Capsules; R
     servings: 45
     url: https://www.toniiq.com/products/ashwagandha
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 63.67 }
     rating:                     # page: 5.0 out of 5 stars, based on 2 reviews
       stars: 5.0
       count: 2
     entered_by: claude
   - retailer: Toniiq
-    price_usd: 63.67            # page: 3 bottles $63.67 (one-time)
+    price_usd: 74.91       # re-read 2026-12-10: 3 Bottles (Save 15%) regular $74.91, sale $63.67; 90 capsules per bottle; sale $63.67
     servings: 135
     url: https://www.toniiq.com/products/ashwagandha
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 63.67 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 24.97            # page: "Toniiq, Ashwagandha , 90 Capsules", $24.97
+    price_usd: 24.97       # re-read 2026-12-10: Regular price $24.97 / Sale price $24.97 Sale; 90 count
     servings: 45
     url: https://www.vitacost.com/products/toniiq-ashwagandha-90-capsules-144813
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 24.97 }
     entered_by: claude
 # Also: 2 bottles $44.94 on toniiq.com. Vitacost lists a 120-count option at
 # $33.97 that Claude couldn't tie to this exact product, so it was left out.

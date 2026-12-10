@@ -16,10 +16,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 32.99            # vitacost.com: sale price $32.99 (regular price also $32.99), 100 softgels
+    price_usd: 32.99       # re-read 2026-12-10: Regular price $32.99; Sale price $32.99; Add to cart
     servings: 100
     url: https://www.vitacost.com/products/qunol-mega-coq10-ubiquinol-100-mg-100-softgels-126274
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 32.99 }
     entered_by: claude
     # MISSING: rating. Page shows a star breakdown (153 reviews) but no average, so none recorded.
 

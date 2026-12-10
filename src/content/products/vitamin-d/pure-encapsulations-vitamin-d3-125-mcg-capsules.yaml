@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 21.00            # vitacost.com: $21.00 (regular and sale price the same), 60 capsules
+    price_usd: 21          # re-read 2026-12-10: "Regular price $21.00" "Sale price $21.00"; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/pure-encapsulations-vitamin-d3-125-mcg-5-000-iu-60-capsules-51840
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 21 }
     entered_by: claude
   # Same retailer also sells the 120-capsule size at $36.00 (https://www.vitacost.com/products/pure-encapsulations-vitamin-d3-125-mcg-5-000-iu-120-capsules-51821); not entered, one size per product.
   # MISSING: a second retailer. Brand site pureencapsulations.com did not come up in search; purecapspro.com (practitioner page) has no prices.

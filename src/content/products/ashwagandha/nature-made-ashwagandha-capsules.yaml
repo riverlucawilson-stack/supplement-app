@@ -21,20 +21,14 @@ dose:
   servings_per_container: 60
 
 prices:
-  - retailer: Nature Made
-    price_usd: 22.89            # .js variant "60": $22.89 one-time
-    servings: 60
-    url: https://www.naturemade.com/products/nature-made-ashwagandha-capsule
-    date_checked: 2026-10-21
-    rating:                     # page: 4.2 average from 70 ratings
-      stars: 4.2
-      count: 70
-    entered_by: claude
+  # Removed 2026-12-10 (not buyable): Nature Made https://www.naturemade.com/products/nature-made-ashwagandha-capsule — page said: $22.89; Low in stock; Discontinued; 2-pack Product No Longer Available
   - retailer: H-E-B
-    price_usd: 14.89            # page: "$14.89 each ($0.25 / ct)", 60 ct
+    price_usd: 14.89       # re-read 2026-12-10: $14.89 each; 60 ct; Find in-stock nearby
     servings: 60
     url: https://www.heb.com/product-detail/nature-made-ashwagandha-capsules-/3820012
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 14.89 }
     entered_by: claude
 
 certifications: []

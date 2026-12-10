@@ -17,10 +17,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 16.00            # vitacost.com: $16.00, 60 capsules, Add to cart shown (stock not stated)
+    price_usd: 16          # re-read 2026-12-10: Regular $16.00 (Sale badge same); Add to cart max 6; 60 caps
     servings: 60
     url: https://www.vitacost.com/products/thorne-melaton-3-60-capsules-3-mg-per-capsule-18750
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 16 }
     entered_by: claude
 
 certifications:

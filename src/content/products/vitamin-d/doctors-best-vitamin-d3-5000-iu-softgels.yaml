@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 10.29            # vitacost.com: regular and sale price $10.29
+    price_usd: 10.29       # re-read 2026-12-10: "Regular price $10.29" "Sale price $10.29"; Add to cart
     servings: 180
     url: https://www.vitacost.com/products/doctor-s-best-vitamin-d3-125-mcg-5-000-iu-180-softgels-21367
-    date_checked: 2026-10-24
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-24, price_usd: 10.29 }
     entered_by: claude
     # rating: page shows 1626 reviews but no stated average, so no rating recorded.
 

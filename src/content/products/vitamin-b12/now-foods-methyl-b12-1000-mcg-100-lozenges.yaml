@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 6.84          # Vitacost page regular price
+    price_usd: 7.16        # re-read 2026-12-09: "Regular price $7.16" "Sale price $7.16"; Add to cart
     servings: 100
     url: https://www.vitacost.com/products/now-foods-methyl-b-12-1-000-mcg-100-lozenges-449
-    date_checked: 2026-10-22
+    date_checked: 2026-12-09
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 6.84 }
     entered_by: claude
     # MISSING: star rating. Page shows a star breakdown but states no average, so none entered.
 

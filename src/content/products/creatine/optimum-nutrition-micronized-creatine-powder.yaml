@@ -15,28 +15,29 @@ dose:
 
 prices:
   - retailer: Optimum Nutrition
-    price_usd: 20.49            # .js: "Unflavored / 60 Servings (0.66 lb)"
+    price_usd: 20.49       # re-read 2026-12-10: Unflavored / 60 Servings (0.66 lb) $20.49, compare_at none, available
     servings: 60
     url: https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-powder
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 53.99 }
     entered_by: claude
   - retailer: Optimum Nutrition
-    price_usd: 31.99            # .js: "Unflavored / 120 Servings (1.32 lb)"
+    price_usd: 31.99       # re-read 2026-12-10: Unflavored / 120 Servings (1.32 lb) $31.99, compare_at none, available
     servings: 120
     url: https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-powder
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 53.99 }
     entered_by: claude
-  - retailer: Optimum Nutrition
-    price_usd: 53.99            # .js: "Unflavored / 240 Servings (2.64 lb)"
-    servings: 240
-    url: https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-powder
-    date_checked: 2026-10-20
-    entered_by: claude
+  # Removed 2026-12-10 (not buyable): Optimum Nutrition https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-powder — page said: Unflavored / 240 Servings (2.64 lb) $53.99, available: No
   - retailer: iHerb
-    price_usd: 27.99            # iHerb: "Unflavored, 1.32 lb (600 g)", "$27.99"
+    price_usd: 28.49       # re-read 2026-12-10: $28.49 for 1.32 lb (600 g); Saved $0.00; In stock
     servings: 120
     url: https://www.iherb.com/pr/optimum-nutrition-micronized-creatine-powder-unflavored-1-32-lb-600-g/68616
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 27.99 }
     rating:                     # iHerb: 4.7, "Based on 14,047 ratings"
       stars: 4.7
       count: 14047

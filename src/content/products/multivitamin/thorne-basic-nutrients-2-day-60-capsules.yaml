@@ -35,10 +35,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 36.00            # regular and sale both $36.00
+    price_usd: 36          # re-read 2026-12-08: "Regular price $36.00" "Sale price $36.00"; 60 count
     servings: 30                # 60 capsules at 2 per day
     url: https://www.vitacost.com/products/thorne-basic-nutrients-2-day-60-capsules-85476
-    date_checked: 2026-10-22
+    date_checked: 2026-12-08
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 36 }
     entered_by: claude
 
 certifications:

@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 13.99          # Vitacost page regular price
+    price_usd: 13.99       # re-read 2026-12-10: "Regular price $13.99" "Sale price $13.99"; Add to cart
     servings: 140
     url: https://www.vitacost.com/products/garden-of-life-organics-b-12-organic-spray-raspberry-2-fl-oz-58-ml-58126
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 13.99 }
     entered_by: claude
     # MISSING: star rating. Page shows a star breakdown but states no average, so none entered.
 

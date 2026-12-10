@@ -24,16 +24,20 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 27.00            # 60 capsules; regular and sale both $27.00
+    price_usd: 27          # re-read 2026-12-10: "Regular price $27.00" "Sale price $27.00"; Add to cart
     servings: 60
     url: https://www.vitacost.com/thorne-basic-b-complex
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 27 }
     entered_by: claude
   - retailer: Thorne
-    price_usd: 27.00            # 60 capsules
+    price_usd: 27          # re-read 2026-12-10: "$27 /60 Capsule(s)"; Add to Cart
     servings: 60
     url: https://www.thorne.com/products/dp/basic-b-complex
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 27 }
     entered_by: claude
 
 certifications: []              # MISSING: nsfsport.com search "thorne" listed only "B-Complex #6" (id 1238120) among B-complexes, and search "b complex"

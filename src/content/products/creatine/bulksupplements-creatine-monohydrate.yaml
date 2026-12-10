@@ -13,25 +13,9 @@ dose:
   creatine_per_serving_g: 5     # only ingredient is creatine monohydrate
   servings_per_container: 100   # 500 g size ÷ 5 g; the page doesn't state servings
 
-prices:
-  - retailer: BulkSupplements.com
-    price_usd: 23.97            # .js: "500 Grams (1.1 lbs)" variant CM500
-    servings: 100               # 500 g ÷ 5 g per serving
-    url: https://www.bulksupplements.com/products/creatine-monohydrate
-    date_checked: 2026-10-20
-    rating:                     # page: "Rated 4.8 of 5.0 stars", "Based on 10,018 Reviews"
-      stars: 4.8
-      count: 10018
-    entered_by: claude
-  - retailer: BulkSupplements.com
-    price_usd: 30.97            # .js: "1 Kilogram (2.2 lbs)" variant CM1KG
-    servings: 200               # 1,000 g ÷ 5 g per serving
-    url: https://www.bulksupplements.com/products/creatine-monohydrate
-    date_checked: 2026-10-20
-    rating:                     # page: "Rated 4.8 of 5.0 stars", "Based on 10,018 Reviews"
-      stars: 4.8
-      count: 10018
-    entered_by: claude
+prices: []
+  # Removed 2026-12-10 (price unclear): BulkSupplements.com https://www.bulksupplements.com/products/creatine-monohydrate — page said: Sale price $22.97 USD; Regular price $20.97 USD; one-time options $17.97, $20.97, $22.97, $23.97, $29.97
+  # Removed 2026-12-10 (price unclear): BulkSupplements.com https://www.bulksupplements.com/products/creatine-monohydrate — page said: Sale price $22.97 USD; Regular price $20.97 USD; one-time options $17.97, $20.97, $22.97, $23.97, $29.97
 
 certifications: []              # no third-party certification named on the page
 # NEEDS YOUR CALL (Informed Sport, 2026-10-20): couldn't confirm a listing. Tried

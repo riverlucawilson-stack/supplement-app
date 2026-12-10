@@ -28,10 +28,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 27.29            # vitacost.com: $27.29 (regular and sale price the same), 100 count, Add to cart shown, no out-of-stock notice
+    price_usd: 27.29       # re-read 2026-12-10: Regular $27.29 (Sale tag same); Add to cart max 12; 100 caps
     servings: 100
     url: https://www.vitacost.com/products/solaray-fermented-organic-turmeric-425-mg-100-organic-capsules-73711
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 27.29 }
     entered_by: claude
 
 # MISSING: certification. Certifier sites not checked. vitacost.com lists USDA Organic, "Lab Verified" and others as brand/retailer claims: not recorded.

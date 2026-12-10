@@ -33,10 +33,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 48.50            # regular and sale both $48.50 (60 count)
+    price_usd: 48.5        # re-read 2026-12-09: "Regular price $48.50" "Sale price $48.50"; Add to cart
     servings: 60                # 60 capsules at 1 per day
     url: https://www.vitacost.com/products/pure-encapsulations-o-n-e-multivitamin-60-capsules-52461
-    date_checked: 2026-10-22
+    date_checked: 2026-12-09
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 48.5 }
     entered_by: claude
 
 certifications: []              # MISSING: no certifier listing checked or found; only the Vitacost page was read

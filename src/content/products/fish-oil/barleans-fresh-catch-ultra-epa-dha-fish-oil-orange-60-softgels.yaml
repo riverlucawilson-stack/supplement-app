@@ -26,10 +26,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 33.99            # "Sale" tag shown but regular and sale price are both $33.99; 60 count
+    price_usd: 33.99       # re-read 2026-12-10: Regular $33.99 (Sale tag same); Add to cart max 12; 60 softgels
     servings: 30                # 60 softgels / 2 per serving
     url: https://www.vitacost.com/products/barlean-s-fresh-catch-ultra-epa-dha-fish-oil-orange-60-softgels-650-mg-per-softgel-14956
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 33.99 }
     entered_by: claude
     # Rating on page: 17 ratings (15 five-star, 2 four-star), no stated average, so none entered.
 

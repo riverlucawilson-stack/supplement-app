@@ -20,19 +20,23 @@ dose:
 
 prices:
   - retailer: Walmart
-    price_usd: 28.84            # walmart.com: $28.84, 80 count
+    price_usd: 28.15       # re-read 2026-12-10: $28.15 one-time purchase; Flash Deal badge; sold by Abit Products, fulfilled by Walmart
     servings: 80
     url: https://www.walmart.com/ip/Nature-s-Bounty-CoQ10-200-mg-Rapid-Release-Softgels-for-Heart-Health-Support-80-Ct/46108211
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 28.84 }
     entered_by: claude
     rating:
       stars: 4.6                # walmart.com: 4.6 out of 5 based on 127 ratings
       count: 127
   - retailer: Vitacost
-    price_usd: 70.57            # vitacost.com: sale price $70.57 (regular also $70.57), twin pack of 2 bottles x 80 softgels
+    price_usd: 70.57       # re-read 2026-12-10: Regular price $70.57; Sale price $70.57; Add to cart
     servings: 160               # 2 bottles x 80 softgels, 1 softgel per serving
     url: https://www.vitacost.com/products/nature-s-bounty-co-q-10-twin-pack-200-mg-2-bottles-80-rapid-release-softgels-each-86133
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 70.57 }
     entered_by: claude
     # MISSING: rating. Page shows a star breakdown (24 ratings) but no average, so none recorded.
 

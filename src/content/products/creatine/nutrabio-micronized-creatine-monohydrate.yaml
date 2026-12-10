@@ -23,19 +23,23 @@ photos:
 
 prices:
   - retailer: iHerb
-    price_usd: 35.99            # "Unflavored, 1.1 lb (500 g)", $35.99
+    price_usd: 35.99       # re-read 2026-12-10: $35.99 (1.1 lb); In stock; 0% off
     servings: 100
     url: https://www.iherb.com/pr/nutrabio-micronized-creatine-monohydrate-unflavored-1-1-lb-500-g/80769
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 35.99 }
     rating:                     # page: 4.8 average, 1,158 reviews
       stars: 4.8
       count: 1158
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 35.99            # "Unflavored, 1.1 lb (500 g)", $35.99
+    price_usd: 35.99       # re-read 2026-12-06: Regular $35.99 (500 g), Sale tag $35.99; Add to cart, max 12
     servings: 100
     url: https://www.vitacost.com/products/nutrabio-micronized-creatine-monohydrate-unflavored-1-1-lb-500-g-80769
-    date_checked: 2026-10-20
+    date_checked: 2026-12-06
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 35.99 }
     entered_by: claude
   - retailer: Target
     price_usd: 38.99            # "1.1 lb (500 g)", $38.99, "Sold & shipped by iHerb"

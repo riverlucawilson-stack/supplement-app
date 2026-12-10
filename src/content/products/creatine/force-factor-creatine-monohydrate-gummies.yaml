@@ -24,19 +24,23 @@ dose:
 
 prices:
   - retailer: iHerb
-    price_usd: 29.99            # iHerb: Assorted Fruit, "150 count", "$29.99"
+    price_usd: 29.99       # re-read 2026-12-10: $29.99 one-time purchase; Saved $0.00; In stock
     servings: 30
     url: https://www.iherb.com/pr/force-factor-creatine-monohydrate-gummies-assorted-fruit-150-gummies/148147
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 29.99 }
     rating:                     # iHerb: "4.1 Based on 110 ratings"
       stars: 4.1
       count: 110
     entered_by: claude
   - retailer: Target
-    price_usd: 32.99            # Target: "Assorted Fruit, 150 Gummies", "$32.99", "Serving Per Container: 30"
+    price_usd: 32.99       # re-read 2026-12-10: $32.99; In Stock; 150 gummies; Serving Per Container: 30
     servings: 30
     url: https://www.target.com/p/force-factor-creatine-monohydrate-gummies-assorted-fruit-150-gummies/-/A-1002751165
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 32.99 }
     rating:                     # Target: "3.7 out of 5 stars with 3 reviews"
       stars: 3.7
       count: 3

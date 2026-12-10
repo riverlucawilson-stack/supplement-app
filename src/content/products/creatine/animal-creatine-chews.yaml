@@ -17,10 +17,12 @@ dose:
 
 prices:
   - retailer: Navy Exchange
-    price_usd: 34.99            # NEX: "Retail Price: $34.99", "Size: 120 COUNT"
+    price_usd: 34.99       # re-read 2026-12-10: Retail price $34.99; 120 COUNT; Based on 0 reviews
     servings: 30                # 120 chews / 4-chew serving
     url: https://www.mynavyexchange.com/universal-nutrition-animal-creatine-chews/14631585
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 34.99 }
     entered_by: claude
 # animalpak.com shows "$29.95" (Sour Surge) but the page text gives no count, so it isn't listed.
 

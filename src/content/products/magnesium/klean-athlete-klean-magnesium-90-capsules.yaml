@@ -15,10 +15,12 @@ dose:
 
 prices:
   - retailer: Klean Athlete
-    price_usd: 26.50            # kleanathlete.com, 90 capsules
+    price_usd: 26.5        # re-read 2026-12-10: Your Price $26.50 USD; In stock; 90 capsules
     servings: 90
     url: https://www.kleanathlete.com/klean-magnesium.html
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 26.5 }
     entered_by: claude
 # Not entered: shop.kleanathlete.com showed $21.59 (was $25.40), marked sold out.
 

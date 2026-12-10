@@ -25,10 +25,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 44.99            # regular and sale both $44.99; page does not state stock status (Add to cart shown)
+    price_usd: 44.99       # re-read 2026-12-10: "Regular price $44.99" "Sale price $44.99"; Add to cart
     servings: 19
     url: https://www.vitacost.com/products/vega-plant-based-protein-performance-protein-recovery-creamy-chocolate-1-lb-13-5-oz-837-g-66667
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 44.99 }
     entered_by: claude
 
 certifications:

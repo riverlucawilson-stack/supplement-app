@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 12.24            # vitacost: $12.24 (sale price equals regular price)
+    price_usd: 11.02       # re-read 2026-12-10: "Regular price $11.02" "Sale price $11.02"; Add to cart
     servings: 90
     url: https://www.vitacost.com/products/now-foods-buffered-c-1000-complex-90-tablets-117137
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 12.24 }
     entered_by: claude
     # No rating entered: the page shows a star breakdown (291 ratings) but no average.
 

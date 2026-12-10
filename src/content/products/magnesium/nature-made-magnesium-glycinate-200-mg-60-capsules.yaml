@@ -17,10 +17,12 @@ dose:
 
 prices:
   - retailer: H-E-B
-    price_usd: 10.68            # heb.com, 60 count
+    price_usd: 10.68       # re-read 2026-12-10: $10.68 each ($0.18/ct); 60 ct; store-specific (Victoria H-E-B plus!)
     servings: 30
     url: https://www.heb.com/product-detail/nature-made-high-absorption-magnesium-glycinate-200-mg-60-ct/5008501
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 10.68 }
     entered_by: claude
 # MISSING: other prices. wegmans.com, citymarket.com (no content/price) and foodlion.com (no price, "See Best Price") gave no price.
 

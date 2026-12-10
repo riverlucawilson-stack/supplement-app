@@ -15,10 +15,12 @@ dose:
 
 prices:
   - retailer: Swolverine
-    price_usd: 24.99            # .js: "Unflavored / 30", 2499 cents
+    price_usd: 24.99       # re-read 2026-12-10: One-time purchase $24.99, no compare-at; 30 servings
     servings: 30
     url: https://swolverine.com/products/creatine-monohydrate
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 24.99 }
     rating:                     # page: "267 verified reviews · Average 4.81 stars"
       stars: 4.81
       count: 267

@@ -15,10 +15,12 @@ dose:
 
 prices:
   - retailer: Thorne
-    price_usd: 52.00            # thorne.com: $52 for 60 scoops
+    price_usd: 52          # re-read 2026-12-10: Bulk powder: $52 for 60 scoops
     servings: 60
     url: https://thorne.com/products/dp/magnesium-bisglycinate
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 52 }
     entered_by: claude
 # Not used: wellbefore.com ($54.99, 6.5 oz "Sweet Flavor") shows no Supplement Facts or servings, so servings can't be set.
 

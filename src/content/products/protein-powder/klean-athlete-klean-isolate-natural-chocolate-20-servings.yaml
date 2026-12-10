@@ -18,10 +18,12 @@ dose:
 
 prices:
   - retailer: Klean Athlete shop
-    price_usd: 59.60            # regular price ("WAS: $59.60"); the $53.64 shown is a time-limited 10%-off-everything sale, not used
+    price_usd: 59.6        # re-read 2026-12-10: "WAS: $59.60" "$53.64"; In stock; sale $53.64
     servings: 20
     url: https://shop.kleanathlete.com/isolate-natural-chocolate/12484092.html
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 59.6 }
     entered_by: claude
 
 # MISSING: NSF Certified for Sport listing for this flavor. Listing id=822017 on nsfsport-prod.nsf.org names

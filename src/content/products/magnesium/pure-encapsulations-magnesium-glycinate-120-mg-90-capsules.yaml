@@ -22,16 +22,20 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 27.00            # vitacost.com: $27.00 for 90 capsules
+    price_usd: 27          # re-read 2026-12-10: Regular $27.00 (Sale tag same); Add to cart max 12; 90 capsules
     servings: 90
     url: https://www.vitacost.com/products/pure-encapsulations-magnesium-glycinate-90-capsules-120-mg-per-capsule-145681
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 27 }
     entered_by: claude
   - retailer: Vitacost (360 capsules)
-    price_usd: 89.61            # vitacost.com: $89.61 for 360 capsules; 1 capsule per serving
+    price_usd: 87          # re-read 2026-12-10: Regular $87.00 (Sale tag same); Add to cart max 12; 360 capsules
     servings: 360
     url: https://www.vitacost.com/products/pure-encapsulations-magnesium-glycinate-360-capsules-120-mg-per-capsule-51827
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 89.61 }
     entered_by: claude
 
 # MISSING: certification. WebSearch of nsfsport.com and sport.wetestyoutrust.com found no listing for this product.

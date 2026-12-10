@@ -27,14 +27,8 @@ photos:
     date_checked: 2026-11-05
     entered_by: claude          # page og:title names Dr. Mercola Calcium with Vitamins D3 & K2 30 Capsules
 
-prices:
-  - retailer: Vitacost
-    price_usd: 35.17            # vitacost.com: $35.17; Add to cart shown, no stock label either way
-    servings: 30
-    url: https://www.vitacost.com/products/dr-mercola-calcium-with-vitamins-d3-k2-30-capsules-80672
-    date_checked: 2026-11-05
-    entered_by: claude
-    # MISSING: rating. Page shows no average; not computed.
+prices: []
+  # Removed 2026-12-10 (not buyable): Vitacost https://www.vitacost.com/products/dr-mercola-calcium-with-vitamins-d3-k2-30-capsules-80672 — page said: "Regular price $35.17"; Temporarily unavailable
 
 # MISSING: certification. Certifier sites not checked. Brand/retailer claims not recorded.
 certifications: []

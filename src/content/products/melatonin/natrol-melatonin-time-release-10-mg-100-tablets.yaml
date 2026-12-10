@@ -19,10 +19,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 17.32            # vitacost.com: $17.32, 100 tablets, Add to cart shown (stock not stated)
+    price_usd: 17.32       # re-read 2026-10-29: Regular $17.32 (Sale tag same); Add to cart; 100 tablets
     servings: 100
     url: https://www.vitacost.com/products/natrol-melatonin-time-release-10-mg-100-tablets-98696
-    date_checked: 2026-11-05
+    date_checked: 2026-10-29
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 17.32 }
     entered_by: claude
 
 # MISSING: certification. nsfsport.com brand search "Natrol" on 2026-11-05 returned no results; USP page (quality-supplements.org) would not load.

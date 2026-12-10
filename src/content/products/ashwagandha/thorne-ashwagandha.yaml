@@ -25,16 +25,20 @@ photos:
 
 prices:
   - retailer: Thorne
-    price_usd: 22.00                # page: "$22 / 30 Capsule(s)", SKU SF828
+    price_usd: 22          # re-read 2026-12-10: $22 /30 Capsule(s); Servings Per Container: 30
     servings: 30
     url: https://www.thorne.com/products/dp/ashwagandha
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 22 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 22.00                # page: "Thorne, Ashwagandha, 120 mg, 30 Capsules", $22.00
+    price_usd: 22          # re-read 2026-12-10: Regular price $22.00 / Sale price $22.00; Total servings 30 count
     servings: 30
     url: https://www.vitacost.com/products/thorne-ashwagandha-120-mg-30-capsules-156374
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 22 }
     entered_by: claude
     # No rating: Vitacost prints a star breakdown (16 ratings) but no average.
 

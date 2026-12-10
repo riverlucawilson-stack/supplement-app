@@ -22,10 +22,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 15.18            # Vitacost: regular price $15.18, 200 coated tablets
+    price_usd: 16.39       # re-read 2026-12-10: "Regular price $16.39" "Sale price $16.39"; Add to cart
     servings: 200
     url: https://www.vitacost.com/products/nature-s-bounty-b-12-1-000-mcg-200-coated-tablets-59925
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 15.18 }
     entered_by: claude
     # Page shows 55 ratings but no stated average, so no rating recorded.
 

@@ -30,10 +30,12 @@ photos:
 
 prices:
   - retailer: Vitamin Shoppe
-    price_usd: 49.99            # vitaminshoppe.com: $49.99, 45 servings (BOGO 50% promo and auto-delivery price ignored)
+    price_usd: 49.99       # re-read 2026-12-10: $49.99 ... In Stock; Rated 4.6 out of 5; 10,759 Reviews
     servings: 45
     url: https://www.vitaminshoppe.com/p/multi-collagen-protein-1-lb-powder/axe1001
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 49.99 }
     entered_by: claude
     rating:
       stars: 4.6                # vitaminshoppe.com

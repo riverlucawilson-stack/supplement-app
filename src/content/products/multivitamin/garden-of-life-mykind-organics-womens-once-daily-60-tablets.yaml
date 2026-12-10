@@ -27,10 +27,12 @@ dose:
 
 prices:
   - retailer: Vitamin Shoppe
-    price_usd: 42.99            # regular $42.99; no sale price shown (Buy 1 get 1 50% off promo, 10/12 to 10/25/2026, and auto-delivery price not used)
+    price_usd: 42.99       # re-read 2026-12-06: "$42.99" ($0.71/serving); Shipping: In Stock
     servings: 60                # 60 tablets at 1 per day
     url: https://www.vitaminshoppe.com/p/garden-of-life-kind-organics-womens-one-multi-60-tablets/gu-1196
-    date_checked: 2026-10-22
+    date_checked: 2026-12-06
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 42.99 }
     entered_by: claude
 
 certifications: []              # MISSING: none looked for beyond the Vitamin Shoppe page; no certifier listing found or checked

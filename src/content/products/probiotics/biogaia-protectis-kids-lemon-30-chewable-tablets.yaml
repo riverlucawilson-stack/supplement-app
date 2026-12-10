@@ -30,10 +30,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 20.55            # vitacost.com: $20.55, 30 count, Add to cart shown, no out-of-stock notice
+    price_usd: 20.55       # re-read 2026-12-10: "Regular price $20.55" "Sale price $20.55"; Add to cart
     servings: 30
     url: https://www.vitacost.com/products/biogaia-protectis-kids-for-gut-comfort-lemon-100-million-cfu-30-probiotic-chewable-tablets-79661
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 20.55 }
     entered_by: claude
     # MISSING: rating. The page shows only a star breakdown (120 ratings), no stated average.
 

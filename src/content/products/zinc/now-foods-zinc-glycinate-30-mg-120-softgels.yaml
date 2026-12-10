@@ -25,10 +25,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 10.40            # vitacost.com: sale price $10.40 (regular price also $10.40), 120 softgels
+    price_usd: 10.4        # re-read 2026-12-10: "Regular price $10.40" "Sale price $10.40"; Add to cart
     servings: 120
     url: https://www.vitacost.com/products/now-foods-zinc-glycinate-120-softgels-18419
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 10.4 }
     entered_by: claude
     # MISSING: rating. Page shows 1,928 reviews as a star breakdown but states no average.
 

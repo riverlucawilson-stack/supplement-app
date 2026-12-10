@@ -27,10 +27,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 12.83            # vitacost.com: sale price $12.83 (regular price also $12.83), 100 capsules
+    price_usd: 12.83       # re-read 2026-12-02: "Regular price $12.83" "Sale price $12.83"; Add to cart
     servings: 100
     url: https://www.vitacost.com/products/jarrow-formulas-vegan-zinc-balance-100-veggie-capsules-278
-    date_checked: 2026-11-05
+    date_checked: 2026-12-02
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 12.83 }
     entered_by: claude
     # MISSING: rating. Page shows 1,631 ratings as a star breakdown but states no average.
 

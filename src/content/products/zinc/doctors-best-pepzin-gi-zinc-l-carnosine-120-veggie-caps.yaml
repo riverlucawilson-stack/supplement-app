@@ -26,10 +26,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 22.99            # vitacost.com: sale price $22.99 (regular price also $22.99), 120 capsules = 60 servings
+    price_usd: 22.99       # re-read 2026-12-10: "Regular price $22.99" "Sale price $22.99"; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/doctor-s-best-pepzin-gi-zinc-l-carnosine-120-veggie-caps-2467
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 22.99 }
     entered_by: claude
     # MISSING: rating. Page shows 1,944 reviews as a star breakdown but states no average.
 

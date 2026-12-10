@@ -28,10 +28,12 @@ dose:
 
 prices:
   - retailer: The Vitamin Shoppe
-    price_usd: 29.99            # Peach, "90 Gummies", "$29.99"; page shows "No Ratings"
+    price_usd: 29.99       # re-read 2026-12-10: $29.99 list price, Save $7.50; Sale $22.49 SALE; Shipping: In Stock; 90 gummies, 18 servin; sale $22.49
     servings: 18
     url: https://www.vitaminshoppe.com/p/creatine-monohydrate-gummies-5-gm-peach-90-gummies/myp-17497
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 29.99 }
     entered_by: claude
   - retailer: GNC
     price_usd: 29.99            # GNC: "Creatine Gummies - Lemon - 90 Gummies (18 Servings)", "$29.99"

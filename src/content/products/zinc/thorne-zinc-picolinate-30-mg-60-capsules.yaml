@@ -24,10 +24,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 23.00            # vitacost.com: sale price $23.00 (regular price also $23.00), 60 capsules
+    price_usd: 23          # re-read 2026-12-10: "Regular price $23.00" "Sale price $23.00"; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/thorne-zinc-picolinate-30-mg-60-capsules-71893
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 23 }
     entered_by: claude
     # MISSING: rating. Page shows 179 ratings as a star breakdown but states no average.
 

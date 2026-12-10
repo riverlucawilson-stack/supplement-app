@@ -22,10 +22,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 11.45            # 100 veg capsules
+    price_usd: 11.45       # re-read 2026-12-10: "Regular price $11.45" "Sale price $11.45"; Add to cart
     servings: 100
     url: https://www.vitacost.com/products/now-foods-b-50-100-veg-capsules-39670
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 11.45 }
     entered_by: claude
 
 certifications: []              # MISSING: not checked on a certifier's site for NOW B-50 (nsfsport "b complex" search showed no NOW listing)

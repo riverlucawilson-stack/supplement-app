@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 13.13            # vitacost.com: "Regular price $13.13", "Sale price $13.13"
+    price_usd: 13.13       # re-read 2026-12-02: "Regular price $13.13" "Sale price $13.13"; Add to cart
     servings: 100
     url: https://www.vitacost.com/products/solgar-vitamin-d3-cholecalciferol-125-mcg-5-000-iu-100-softgels-23559
-    date_checked: 2026-10-24
+    date_checked: 2026-12-02
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-24, price_usd: 13.13 }
     entered_by: claude
     # rating: page shows 663 reviews but no average, so no rating recorded.
 

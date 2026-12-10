@@ -30,10 +30,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 9.67             # vitacost.com: $9.67; Add to cart shown, no stock label either way
+    price_usd: 9.67        # re-read 2026-12-10: Regular price $9.67; Sale price $9.67; Add to cart
     servings: 30
     url: https://www.vitacost.com/products/vitacost-calcium-citrate-natural-orange-120-chewable-tablets-158551
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 9.67 }
     entered_by: claude
 
 # MISSING: certification. Certifier sites not checked. Brand/retailer claims not recorded.

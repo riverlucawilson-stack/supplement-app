@@ -28,10 +28,12 @@ photos:
 
 prices:
   - retailer: Target
-    price_usd: 21.99            # target.com: $21.99 online, 11.5 oz
+    price_usd: 21.99       # re-read 2026-12-10: $21.99 when purchased online
     servings: 14
     url: https://target.com/p/vital-proteins-vanilla-collagen-peptides-dietary-supplement-11-5oz/-/A-83940895
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 21.99 }
     entered_by: claude
     rating:
       stars: 4.2                # target.com: 4.2 out of 5

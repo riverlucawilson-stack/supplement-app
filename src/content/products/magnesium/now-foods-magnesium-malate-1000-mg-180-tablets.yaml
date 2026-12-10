@@ -23,16 +23,20 @@ photos:
 
 prices:
   - retailer: NOW Foods
-    price_usd: 25.99            # nowfoods.com, 180 tablets (SKU 1300); page showed "Out of Stock"
+    price_usd: 25.99       # re-read 2026-12-10: Regular price $25.99; Add to Cart; 180 Tablets (180 servings)
     servings: 180
     url: https://nowfoods.com/supplements/magnesium-malate-1000-mg-tablets
-    date_checked: 2026-10-24
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-24, price_usd: 25.99 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 12.73            # vitacost.com regular price, 180 tablets
+    price_usd: 14.32       # re-read 2026-12-10: Regular $14.32 (Sale tag same); Add to cart max 12; 180 tablets
     servings: 180
     url: https://www.vitacost.com/products/now-foods-magnesium-malate-1-000-mg-180-tablets-692
-    date_checked: 2026-10-24
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-24, price_usd: 12.73 }
     entered_by: claude
     # Rating not entered: the page states no average (only a star distribution, 1,689 reviews).
 

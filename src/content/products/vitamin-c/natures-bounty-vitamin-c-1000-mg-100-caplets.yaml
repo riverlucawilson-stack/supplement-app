@@ -22,10 +22,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 11.50            # Vitacost: regular price, 100 caplets
+    price_usd: 12.03       # re-read 2026-12-10: "Regular price $12.03" "Sale price $12.03"; Add to cart
     servings: 100
     url: https://www.vitacost.com/products/nature-s-bounty-vitamin-c-1-000-mg-100-caplets-67786
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 11.5 }
     entered_by: claude
     # MISSING: rating. Page shows a star distribution but states no average, so none entered.
 

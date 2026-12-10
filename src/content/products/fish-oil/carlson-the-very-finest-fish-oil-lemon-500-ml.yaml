@@ -25,10 +25,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 59.42            # regular and sale both $59.42; 500 mL natural lemon
+    price_usd: 59.42       # re-read 2026-12-10: Regular $59.42 (Sale label same); Add to cart max 12; 16.9 fl oz, ~100 servings
     servings: 100
     url: https://www.vitacost.com/products/carlson-norwegian-the-very-finest-fish-oil-natural-lemon-16-9-fl-oz-500-ml-2796
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 59.42 }
     entered_by: claude
 
 # MISSING: certification. Vitacost lists "IFOS" as a bare bullet with no link; no nutrasource page was reached from pages read, so none entered.

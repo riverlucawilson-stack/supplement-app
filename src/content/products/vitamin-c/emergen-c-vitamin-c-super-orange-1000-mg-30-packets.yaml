@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 15.43            # vitacost: $15.43 (sale price equals regular price)
+    price_usd: 15.43       # re-read 2026-12-10: "Regular price $15.43" "Sale price $15.43"; Add to cart
     servings: 30
     url: https://www.vitacost.com/products/emergen-c-vitamin-c-super-orange-1-000-mg-30-packets-0-32-oz-9-1-g-each-18057
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 15.43 }
     entered_by: claude
     # No rating entered: the page shows a star breakdown (254 reviews) but no average.
 

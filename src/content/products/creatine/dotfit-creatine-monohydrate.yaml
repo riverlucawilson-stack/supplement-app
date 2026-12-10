@@ -19,10 +19,12 @@ dose:
 
 prices:
   - retailer: dotFIT
-    price_usd: 36.95            # page: "10.58 oz (300 g)", "$36.95" one-time purchase
+    price_usd: 36.95       # re-read 2026-12-10: Regular price $36.95 One time purchase; Available; Servings Per Container: 60
     servings: 60
     url: https://www.dotfit.com/creatine-monohydrate-unflavored
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 36.95 }
     entered_by: claude
 
 certifications:

@@ -27,10 +27,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 8.14             # vitacost.com: $8.14, 60 tablets, In stock
+    price_usd: 8.14        # re-read 2026-12-05: Regular $8.14 (Sale tag same); Add to cart max 12; 60 tablets
     servings: 60
     url: https://www.vitacost.com/natures-bounty-dual-spectrum-melatonin-5-mg-60-bi-layer-tablets
-    date_checked: 2026-11-05
+    date_checked: 2026-12-05
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 8.14 }
     entered_by: claude
 
 # MISSING: certification. nsfsport.com brand search on 2026-11-05 for "Nature's Bounty" returned no results; USP page (quality-supplements.org) would not load.

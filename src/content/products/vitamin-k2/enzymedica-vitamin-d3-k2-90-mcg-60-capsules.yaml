@@ -24,10 +24,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 20.24            # vitacost.com: "Regular price $20.24"
+    price_usd: 20.24       # re-read 2026-12-10: "Regular price $20.24" "Sale price $20.24"; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/enzymedica-vitamin-d3-vitamin-k2-60-capsules-115983
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 20.24 }
     entered_by: claude
 
 # MISSING: certifications. Not checked on any certifier's own site.

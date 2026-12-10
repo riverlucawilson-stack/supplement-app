@@ -18,10 +18,12 @@ dose:
 
 prices:
   - retailer: Grove Collaborative
-    price_usd: 14.84                # page: "$14.84", "45 count"
+    price_usd: 14.84       # re-read 2026-12-10: Reg. $14.84; 50% off Autoship items in your first order; 45 count
     servings: 15                    # 45 gummies / 3 per serving
     url: https://www.grove.co/products/ashwagandha-gummies-gaia-herbs
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 14.84 }
     rating:                         # page: 3.6 average, 31 reviews
       stars: 3.6
       count: 31

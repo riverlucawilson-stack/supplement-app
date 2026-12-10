@@ -30,10 +30,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 8.43             # vitacost.com: $8.43 sale price (the page shows $10.22 struck through in one place and "Regular price $8.43" in another), 60 count, Add to cart shown, no out-of-stock notice
+    price_usd: 10.69       # re-read 2026-12-10: Regular $10.69 (Sale tag same); Add to cart max 12; 450 mg 60 caps
     servings: 60
     url: https://www.vitacost.com/products/nature-s-bounty-turmeric-450-mg-60-capsules-32464
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 8.43 }
     entered_by: claude
 
 # MISSING: certification. Certifier sites not checked. vitacost.com says "Laboratory Tested": brand claim only, not recorded.

@@ -56,3 +56,12 @@ export function bestPrice(product: Product, today: Date): PriceMath | undefined 
   const prices = allPrices(product, today);
   return prices.find((p) => !p.stale) ?? prices[0];
 }
+
+/** The most recent earlier reading of a price entry, and how the current price compares. */
+export function lastChange(price: { price_usd: number; history?: { date: Date; price_usd: number }[] }) {
+  const h = price.history;
+  if (!h || h.length === 0) return undefined;
+  const prev = [...h].sort((a, b) => b.date.getTime() - a.date.getTime())[0];
+  const diff = Math.round((price.price_usd - prev.price_usd) * 100) / 100;
+  return { date: prev.date, previous: prev.price_usd, diff, direction: diff > 0 ? 'up' : diff < 0 ? 'down' : 'same' } as const;
+}

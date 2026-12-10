@@ -24,10 +24,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 124.95           # regular and sale both $124.95; page does not state stock status (Add to cart shown)
+    price_usd: 124.95      # re-read 2026-12-10: "Regular price $124.95" "Sale price $124.95"; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/nutricost-whey-protein-isolate-milk-chocolate-5-lb-2-268-g-139414
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 124.95 }
     entered_by: claude
 
 # MISSING: certifications. NSF Certified for Sport results page (Protein) shows no Nutricost entry; other certifiers not checked.

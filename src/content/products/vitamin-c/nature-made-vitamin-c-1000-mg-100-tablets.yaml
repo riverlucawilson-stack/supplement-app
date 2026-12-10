@@ -13,14 +13,8 @@ dose:
   vitamin_c_per_serving_mg: 1000 # vitacost: 1,000 mg
   servings_per_container: 100
 
-prices:
-  - retailer: Vitacost
-    price_usd: 10.00            # vitacost: "Regular price $10.00" (a struck-through $14.54 is also shown; auditor read $10.00 as the labeled regular price). Page said "Temporarily unavailable" on 2026-10-22.
-    servings: 100
-    url: https://www.vitacost.com/products/nature-made-vitamin-c-1-000-mg-100-tablets-160995
-    date_checked: 2026-10-22
-    entered_by: claude
-    # No star rating: page shows "No reviews".
+prices: []
+  # Removed 2026-12-10 (not buyable): Vitacost https://www.vitacost.com/products/nature-made-vitamin-c-1-000-mg-100-tablets-160995 — page said: "Regular price ~~$14.54~~ Sale price $10.00"; Temporarily unavailable
 
 # MISSING/CHECK: certification. Vitacost page says "USP Verified Dietary Supplement", but that is the brand/retailer claim.
 # quality-supplements.org could not be fetched (client error), so no USP listing was confirmed.

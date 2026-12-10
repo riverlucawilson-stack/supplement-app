@@ -21,10 +21,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 34.99            # 90 tablets (page also lists 60 for 26.99 and 30 for 15.49)
+    price_usd: 34.99       # re-read 2026-12-10: Regular price $34.99 / Sale price $34.99; 90 count
     servings: 90
     url: https://www.vitacost.com/megafood-balanced-b-complex-with-vitamin-b12-vitamin-b6-and-folate-90-tablets
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 34.99 }
     entered_by: claude
 
 certifications: []              # MISSING: not checked on a certifier's site

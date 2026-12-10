@@ -22,16 +22,20 @@ photos:
 
 prices:
   - retailer: Thorne
-    price_usd: 20.00            # thorne.com: "$20" for 60 capsules
+    price_usd: 20          # re-read 2026-12-10: "$20 /60 Capsule(s)"; Add to Cart
     servings: 60
     url: https://thorne.com/products/dp/vitamin-d-5000
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 20 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 20.00            # vitacost.com: "$20.00 USD"
+    price_usd: 20          # re-read 2026-12-09: "Regular price $20.00" "Sale price $20.00"; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/thorne-d-5-000-60-capsules-125-mcg-per-capsule-18451
-    date_checked: 2026-10-21
+    date_checked: 2026-12-09
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 20 }
     entered_by: claude
 
 certifications:

@@ -16,10 +16,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 29.99            # vitacost.com: sale price $29.99 (regular price also $29.99), 120 softgels
+    price_usd: 29.99       # re-read 2026-12-10: Regular price $29.99; Sale price $29.99; Add to cart
     servings: 120
     url: https://www.vitacost.com/products/qunol-ultra-coq10-100-mg-120-softgels-63911
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 29.99 }
     entered_by: claude
     # MISSING: rating. Page shows a star breakdown (205 reviews) but no average, so none recorded.
 

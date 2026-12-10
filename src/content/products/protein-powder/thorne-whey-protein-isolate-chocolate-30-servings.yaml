@@ -25,10 +25,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 65.00            # regular; page showed regular and sale both $65.00
+    price_usd: 65          # re-read 2026-12-10: "Regular price $65.00" "Sale price $65.00"; Add to cart
     servings: 30
     url: https://www.vitacost.com/products/thorne-whey-protein-isolate-chocolate-1-99-lb-906-g-68452
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 65 }
     entered_by: claude
 
 certifications:

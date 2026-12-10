@@ -15,10 +15,12 @@ dose:
 
 prices:
   - retailer: The Vitamin Shoppe
-    price_usd: 16.49            # page price today $16.49 (sale; regular "$21.99"), Unflavored 30 servings
+    price_usd: 21.99       # re-read 2026-12-10: $21.99 ($0.73/serving); Shipping: In Stock; 30 servings
     servings: 30
     url: https://www.vitaminshoppe.com/p/creaclear-5-gm-5-4-oz-powder/kgm-17337
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 16.49 }
     rating:                     # "Rated 5 out of 5", "1 Review"
       stars: 5
       count: 1

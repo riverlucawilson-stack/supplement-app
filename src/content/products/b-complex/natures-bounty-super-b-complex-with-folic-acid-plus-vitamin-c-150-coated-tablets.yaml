@@ -23,10 +23,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 11.83            # 150 coated tablets
+    price_usd: 11.83       # re-read 2026-12-10: "Regular price $11.83" "Sale price $11.83"; Add to cart
     servings: 150
     url: https://www.vitacost.com/products/nature-s-bounty-super-b-complex-with-folic-acid-plus-vitamin-c-150-coated-tablets-32457
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 11.83 }
     entered_by: claude
 
 certifications: []              # MISSING: not checked on a certifier's site

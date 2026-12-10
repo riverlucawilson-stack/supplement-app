@@ -19,10 +19,12 @@ dose:
 
 prices:
   - retailer: Klean Athlete
-    price_usd: 44.50            # regular price on kleanathlete.com (no sale shown); page said "Log In to Add to Cart"
+    price_usd: 44.5        # re-read 2026-12-09: $44.50 USD; In stock; 60 softgels
     servings: 60
     url: https://www.kleanathlete.com/klean-omega-60.html
-    date_checked: 2026-10-22
+    date_checked: 2026-12-09
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 44.5 }
     entered_by: claude
 
 certifications:

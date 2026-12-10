@@ -24,10 +24,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 10.05            # vitacost.com: sale price $10.05 (regular price also $10.05), 120 count
+    price_usd: 10.05       # re-read 2026-12-10: "Regular price $10.05" "Sale price $10.05"; Add to cart
     servings: 120
     url: https://www.vitacost.com/products/now-foods-zinc-picolinate-50-mg-120-veg-capsules-878
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 10.05 }
     entered_by: claude
     # MISSING: rating. Page shows 3,107 ratings as a star breakdown but states no average.
 

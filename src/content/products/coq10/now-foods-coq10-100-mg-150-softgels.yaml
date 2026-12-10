@@ -14,14 +14,8 @@ dose:
   coq10_per_serving_mg: 100     # vitacost.com: Coenzyme Q10 (CoQ10) 100 mg
   servings_per_container: 150
 
-prices:
-  - retailer: Vitacost
-    price_usd: 27.99            # vitacost.com: sale price $27.99 (regular price also $27.99), 150 softgels
-    servings: 150
-    url: https://www.vitacost.com/products/now-foods-coq10-100-mg-150-softgels-319
-    date_checked: 2026-11-05
-    entered_by: claude
-    # MISSING: rating. Page shows a star breakdown (212 reviews) but no average, so none recorded.
+prices: []
+  # Removed 2026-12-10 (not buyable): Vitacost https://www.vitacost.com/products/now-foods-coq10-100-mg-150-softgels-319 — page said: Regular price $30.86; Temporarily unavailable
 
 # MISSING: certification. Page lists Non GMO, Kosher, "GMP Quality Assured" (brand/retailer claims). Certifier sites not checked.
 certifications: []

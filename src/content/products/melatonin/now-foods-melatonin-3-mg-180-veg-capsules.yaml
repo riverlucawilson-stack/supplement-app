@@ -17,10 +17,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 9.17             # vitacost.com: $9.17, 180 capsules, Add to cart shown (stock not stated)
+    price_usd: 9.17        # re-read 2026-12-10: Regular $9.17 (Sale tag same); Add to cart max 12; 180 caps
     servings: 180
     url: https://www.vitacost.com/products/now-foods-melatonin-3-mg-180-veg-capsules-328
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 9.17 }
     entered_by: claude
 
 # MISSING: certification. nsfsport.com brand search "NOW" on 2026-11-05 returned no results; USP page (quality-supplements.org) would not load. nowfoods.com page names no certifier.

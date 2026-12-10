@@ -16,10 +16,12 @@ dose:
 
 prices:
   - retailer: NOW Foods
-    price_usd: 12.99            # nowfoods.com size table: 120 softgels (SKU 0372) $12.99
+    price_usd: 12.99       # re-read 2026-12-10: "120 Softgels $ 12.99"
     servings: 120
     url: https://www.nowfoods.com/products/supplements/vitamin-d-3-5000-iu-softgels
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 12.99 }
     entered_by: claude
 
 # MISSING: third-party sport/quality certification. The NOW page (and https://www.nowfoods.com/0372)

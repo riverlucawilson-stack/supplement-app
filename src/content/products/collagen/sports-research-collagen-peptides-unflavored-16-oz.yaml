@@ -28,10 +28,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 32.95            # vitacost.com: sale price $32.95 (regular price also $32.95), 16 oz (454 g)
+    price_usd: 32.95       # re-read 2026-12-10: Regular price $32.95; Sale price $32.95; Add to cart
     servings: 41
     url: https://www.vitacost.com/products/sports-research-collagen-peptides-unflavored-16-oz-454-g-71106
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 32.95 }
     entered_by: claude
     # MISSING: rating. Page shows 1,316 ratings as a star breakdown but states no average.
 

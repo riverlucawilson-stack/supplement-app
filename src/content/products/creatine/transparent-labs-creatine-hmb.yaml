@@ -21,22 +21,28 @@ dose:
 
 prices:
   - retailer: Transparent Labs
-    price_usd: 49.99            # .js: "30sv / Unflavored" 4999 cents
+    price_usd: 49.99       # re-read 2026-12-10: 30sv variants $49.99, compare_at null, most available
     servings: 30
     url: https://www.transparentlabs.com/products/creatine-hmb
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 89.99 }
     entered_by: claude            # page shows "3425 Reviews" but no average, so no rating
   - retailer: Transparent Labs
-    price_usd: 89.99            # .js: "60sv / Unflavored" 8999 cents
+    price_usd: 89.99       # re-read 2026-12-10: 60sv variants $89.99, compare_at null; Unflavored/Blue Raspberry available, 3 flavors unav
     servings: 60
     url: https://www.transparentlabs.com/products/creatine-hmb
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 89.99 }
     entered_by: claude
   - retailer: Scheels
-    price_usd: 49.99            # "Transparent Labs HMB Creatine", 30 Servings, $49.99 (Hawaiian Splash selected)
+    price_usd: 49.99       # re-read 2026-12-10: 30 Servings, $49.99; Available To Ship
     servings: 30
     url: https://www.scheels.com/p/87465900024/
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 49.99 }
     rating:                     # page data: "averageRating":4.7, "ratingCount":2634
       stars: 4.7
       count: 2634

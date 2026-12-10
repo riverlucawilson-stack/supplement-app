@@ -29,10 +29,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 39.95            # Vitacost: "8.04 oz (228 g)", $39.95
+    price_usd: 39.95       # re-read 2026-12-10: Regular price $39.95; Sale price $39.95; Add to cart; No reviews
     servings: 30
     url: https://www.vitacost.com/products/bodyhealth-perfect-amino-creatine-8-04-oz-228-g-160839
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 39.95 }
     entered_by: claude
   # Not added: bodyhealth.com sells "Creatine Powder / 1 Container" for $43.95, but its
   # page doesn't state the container size or servings in text (and shows "Pre-Order").

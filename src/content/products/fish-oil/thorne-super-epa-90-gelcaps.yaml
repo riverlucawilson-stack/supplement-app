@@ -26,10 +26,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 41.00            # regular and sale both $41.00 (page shows a "Sale" tag); 90 count
+    price_usd: 41          # re-read 2026-12-10: Regular $41.00 (Sale tag same); Add to cart max 6; 90 gelcaps
     servings: 90
     url: https://www.vitacost.com/products/thorne-super-epa-90-gelcaps-85477
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 41 }
     entered_by: claude
 
 # MISSING: certification. No nsfsport.com listing URL reached for Thorne Super EPA. thorne.com's NSF claim is not a source; Vitacost page names no third-party certification.

@@ -15,10 +15,12 @@ dose:
 
 prices:
   - retailer: XWERKS
-    price_usd: 49.00            # page: one-time "$49.00", "/ 80 servings · $0.61 per serving"
+    price_usd: 49          # re-read 2026-12-10: One-time purchase $49.00 (80 servings); Subscribe & Save $44.10
     servings: 80
     url: https://xwerks.com/products/xwerks-lift
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 49 }
     rating:                     # page: "4.9 · 140 reviews"
       stars: 4.9
       count: 140

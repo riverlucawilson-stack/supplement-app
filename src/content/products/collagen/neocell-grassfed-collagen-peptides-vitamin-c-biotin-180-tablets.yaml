@@ -29,10 +29,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 15.37            # vitacost.com: $15.37 for 180 count
+    price_usd: 15.37       # re-read 2026-12-10: Regular price $15.37; Sale price $15.37; Maximum of 12
     servings: 30
     url: https://www.vitacost.com/products/neocell-grassfed-collagen-peptides-vitamin-c-biotin-180-tablets-113088
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 15.37 }
     entered_by: claude
     # MISSING: rating. Page shows only a star breakdown (1,449 ratings), no stated average, so none recorded.
 

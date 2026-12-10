@@ -32,10 +32,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 15.83            # regular and sale both $15.83
+    price_usd: 16.34       # re-read 2026-12-10: Regular $16.34 (Sale tag same); Add to cart max 12; 200 tablets
     servings: 200               # 200 tablets at 1 per day
     url: https://www.vitacost.com/products/centrum-adults-multivitamin-200-tablets-125279
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 15.83 }
     entered_by: claude
 
 certifications: []              # MISSING: none looked for beyond the Vitacost page; no certifier listing found or checked

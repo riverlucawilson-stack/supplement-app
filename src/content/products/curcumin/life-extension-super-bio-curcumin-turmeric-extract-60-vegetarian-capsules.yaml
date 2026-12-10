@@ -29,10 +29,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 30.00            # vitacost.com: $30.00 (regular and sale price the same), 60 count, Add to cart shown, no out-of-stock notice
+    price_usd: 30          # re-read 2026-11-26: Regular $30.00 (Sale tag same); Add to cart max 12; 60 caps
     servings: 60
     url: https://www.vitacost.com/products/life-extension-super-bio-curcumin-turmeric-extract-60-vegetarian-capsules-400-mg-per-capsule-15211
-    date_checked: 2026-11-05
+    date_checked: 2026-11-26
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 30 }
     entered_by: claude
 
 # MISSING: certification. Certifier sites not checked. vitacost.com says "Non GMO LE Certified": brand claim, not recorded.

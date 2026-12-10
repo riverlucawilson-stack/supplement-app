@@ -24,10 +24,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 19.59                # page: "$19.59", "60 Vegan Tablets"
+    price_usd: 19.59       # re-read 2026-12-10: Regular price $19.59 / Sale price $19.59; 60 tablets
     servings: 60
     url: https://www.vitacost.com/products/garden-of-life-organics-ashwagandha-60-vegan-tablets-600-mg-per-tablet-85255
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 19.59 }
     entered_by: claude
     # No rating: page shows a star breakdown but no overall average.
 # Thrive Market ($19.09, "Compare at $27.99") left out: it's a membership store and the page

@@ -29,14 +29,8 @@ photos:
     date_checked: 2026-11-05
     entered_by: claude
 
-prices:
-  - retailer: Vitacost
-    price_usd: 27.55            # vitacost.com: $27.55, 30 capsules, Add to cart shown
-    servings: 30
-    url: https://www.vitacost.com/garden-of-life-dr-formulated-probiotics-once-daily-30-billion-30-vegetarian-capsules-1
-    date_checked: 2026-11-05
-    entered_by: claude
-    # MISSING: rating. The page shows only a star breakdown (71 ratings), no stated average.
+prices: []
+  # Removed 2026-12-10 (not buyable): Vitacost https://www.vitacost.com/garden-of-life-dr-formulated-probiotics-once-daily-30-billion-30-vegetarian-capsules-1 — page said: "Regular price $27.55"; Temporarily unavailable
 
 # MISSING: certification. The brand page shows badges (e.g. NSF GF Certified) but certifier sites were not checked.
 certifications: []

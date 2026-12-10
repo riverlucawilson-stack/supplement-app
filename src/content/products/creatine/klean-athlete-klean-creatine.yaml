@@ -15,10 +15,12 @@ dose:
 
 prices:
   - retailer: Klean Athlete
-    price_usd: 34.50            # kleanathlete.com: "Your Price $34.50"
+    price_usd: 34.5        # re-read 2026-12-10: Retail Price $34.50; Your Price $34.50; in stock; Log In to Add to Cart
     servings: 60
     url: https://www.kleanathlete.com/klean-creatine.html
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 34.5 }
     entered_by: claude
 
 certifications:

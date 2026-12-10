@@ -30,10 +30,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 30.25            # vitacost.com: $30.25, 28 capsules (page also lists 42 ct $42.77 and 56 ct $51.02), Add to cart shown
+    price_usd: 30.25       # re-read 2026-12-10: "Regular price $30.25" "Sale price $30.25"; Add to cart
     servings: 28
     url: https://www.vitacost.com/products/align-probiotics-24-7-digestive-support-probiotic-supplement-28-capsules-83453
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 30.25 }
     entered_by: claude
     # MISSING: rating. The page shows only a star breakdown (29 ratings), no stated average.
 

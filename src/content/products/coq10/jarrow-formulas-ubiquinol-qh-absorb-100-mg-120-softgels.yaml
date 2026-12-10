@@ -16,10 +16,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 82.16            # vitacost.com: sale price $82.16 (regular price also $82.16), 120 softgels
+    price_usd: 82.16       # re-read 2026-12-10: Regular price $82.16; Sale price $82.16; Add to cart
     servings: 120
     url: https://www.vitacost.com/products/jarrow-formulas-ubiquinol-qh-absorb-max-absorption-100-mg-120-softgels-36529
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 82.16 }
     entered_by: claude
     # MISSING: rating. Page shows 291 ratings but no average, so none recorded.
 

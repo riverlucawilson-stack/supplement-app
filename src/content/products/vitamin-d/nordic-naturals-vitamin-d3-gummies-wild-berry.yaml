@@ -20,16 +20,20 @@ dose:
 
 prices:
   - retailer: Nordic Naturals
-    price_usd: 14.95            # nordic.com: $14.95 one-time purchase, 60 gummies ($13.46 subscribe and save not used)
+    price_usd: 14.95       # re-read 2026-12-10: "$14.95" 60 Count - Wild Berry; Add to Cart
     servings: 60
     url: https://www.nordic.com/products/vitamin-d3-gummies/
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 14.95 }
     entered_by: claude
   - retailer: Good Eggs
-    price_usd: 17.49            # goodeggs.com: $17.49, 60 gummies
+    price_usd: 17.79       # re-read 2026-12-10: "17.79"; 60 count; Available for Delivery
     servings: 60
     url: https://www.goodeggs.com/nordicnaturals/wild-berries-vitamin-d3-gummies/5fa9fd7f062445000eb2b582
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 17.49 }
     entered_by: claude
 
 # MISSING: certification. nsfsport.com lists "Vitamin D3 Gummies Sport" (ids 1410562, 1334637) for Nordic Naturals, but flavor "Other" and a Sport SKU

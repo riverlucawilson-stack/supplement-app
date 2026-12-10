@@ -17,10 +17,12 @@ dose:
 
 prices:
   - retailer: Life Extension
-    price_usd: 42.00            # lifeextension.com: $42.00 regular price (AutoShip also shown at $42.00 "Save 19%"; page's $0.57/count does not match, so regular price used)
+    price_usd: 42          # re-read 2026-12-10: Regular $42.00; Sign in to see your SALE price!; Add To Cart
     servings: 60
     url: https://www.lifeextension.com/vitamins-supplements/item01426/super-ubiquinol-coq10-with-enhanced-mitochondrial-support
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 42 }
     entered_by: claude
     rating:
       stars: 4.9                # lifeextension.com: 4.9 average from 549 reviews

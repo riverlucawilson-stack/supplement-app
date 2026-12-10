@@ -32,10 +32,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 26.59            # vitacost.com: $26.59 (regular and sale price the same), 120 count, Add to cart shown, no out-of-stock notice
+    price_usd: 26.59       # re-read 2026-12-10: Regular $26.59; Add to cart max 12; 120 gummies, 30 servings
     servings: 30
     url: https://www.vitacost.com/products/garden-of-life-organics-turmeric-gummies-120-vegan-gummy-drops-85260
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 26.59 }
     entered_by: claude
 
 # MISSING: certification. Certifier sites not checked. vitacost.com lists USDA Organic, Non-GMO Project Verified and NSF Certified Gluten-Free as brand/retailer claims: not recorded.

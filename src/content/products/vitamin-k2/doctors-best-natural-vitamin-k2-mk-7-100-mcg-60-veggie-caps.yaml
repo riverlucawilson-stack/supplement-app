@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 13.99            # vitacost.com: "Regular price" $13.99 for 60 capsules
+    price_usd: 13.99       # re-read 2026-12-10: "Regular price $13.99" "Sale price $13.99"; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/doctor-s-best-natural-vitamin-k2-mk-7-100-mcg-60-veggie-caps-61585
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 13.99 }
     entered_by: claude
 
 # MISSING/CHECK: certification. nsfsport.com results list did not show Doctor's Best in its brand list;

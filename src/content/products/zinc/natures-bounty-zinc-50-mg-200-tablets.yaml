@@ -24,10 +24,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 10.14            # vitacost.com: sale price $10.14 (regular price also $10.14), 200 tablets
+    price_usd: 10.14       # re-read 2026-12-10: "Regular price $10.14" "Sale price $10.14"; Add to cart
     servings: 200
     url: https://www.vitacost.com/natures-bounty-zinc-50-mg-200-caplets
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 10.14 }
     entered_by: claude
     # MISSING: rating. Page shows 91 reviews as a star breakdown but states no average.
 

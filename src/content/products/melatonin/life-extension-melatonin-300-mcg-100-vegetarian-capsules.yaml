@@ -25,10 +25,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 7.50             # vitacost.com: $7.50, 100 capsules, Add to cart shown (stock not stated)
+    price_usd: 7.5         # re-read 2026-12-10: Regular $7.50; Add to cart max 12; 300 mcg 100 caps
     servings: 100
     url: https://www.vitacost.com/products/life-extension-melatonin-300-mcg-100-vegetarian-capsules-47809
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 7.5 }
     entered_by: claude
 
 # MISSING: certification. nsfsport.com brand search on 2026-11-05 for "Life Extension" returned no results; USP page (quality-supplements.org) would not load.

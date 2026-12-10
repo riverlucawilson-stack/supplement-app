@@ -22,10 +22,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 13.50            # vitacost.com: "Regular price $13.50"
+    price_usd: 13.5        # re-read 2026-12-10: "Regular price $13.50" "Sale price $13.50"; Add to cart
     servings: 90
     url: https://www.vitacost.com/products/life-extension-low-dose-vitamin-k2-mk-7-45-mcg-90-softgels-68439
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 13.5 }
     entered_by: claude
 
 # MISSING: certifications. Not checked on any certifier's own site (page mentions only "Non GMO LE Certified", a brand claim).

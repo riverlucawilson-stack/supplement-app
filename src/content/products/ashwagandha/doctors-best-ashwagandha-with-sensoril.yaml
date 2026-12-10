@@ -27,18 +27,14 @@ photos:
     entered_by: claude
 
 prices:
-  - retailer: Doctor's Best
-    price_usd: 12.99            # .js "Default Title": $12.99 (60 veggie caps, only size)
-    servings: 30
-    url: https://www.doctorsbest.com/products/doctor-s-best-ashwagandha-60-veggie-caps-125-mg-per-capsule-56017
-    date_checked: 2026-10-21
-    entered_by: claude
-    # CHECK: the page showed "Sold out" although the .js data said available.
+  # Removed 2026-12-10 (not buyable): Doctor's Best https://www.doctorsbest.com/products/doctor-s-best-ashwagandha-60-veggie-caps-125-mg-per-capsule-56017 — page said: Regular price $12.99 USD ... Sale Sold out
   - retailer: Vitacost
-    price_usd: 12.99            # page: "Doctor's Best, Ashwagandha, 60 Veggie Caps (125 mg per Capsule)", $12.99
+    price_usd: 12.99       # re-read 2026-12-10: Regular price $12.99 / Sale price $12.99; Maximum of 12
     servings: 30
     url: https://www.vitacost.com/products/doctor-s-best-ashwagandha-60-veggie-caps-125-mg-per-capsule-56017
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 12.99 }
     entered_by: claude
     # rating left out: 181 reviews but no printed average
 

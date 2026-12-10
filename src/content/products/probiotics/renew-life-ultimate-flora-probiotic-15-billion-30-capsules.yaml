@@ -32,10 +32,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 21.91            # vitacost.com: $21.91, 15B / 30 count variant, Add to cart shown. CHECK: page also shows a second 15B/30 ct option at $21.92.
+    price_usd: 21.91       # re-read 2026-12-10: "Regular price $21.91" "Sale price $21.91"; Add to cart
     servings: 30
     url: https://www.vitacost.com/products/renew-life-ultimate-flora-probiotic-30-delayed-release-vegan-capsules-101804
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 21.91 }
     entered_by: claude
     # MISSING: rating. The page shows only a star breakdown (24 ratings), no stated average.
 

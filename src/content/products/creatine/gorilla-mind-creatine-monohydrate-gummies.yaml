@@ -27,10 +27,12 @@ dose:
 
 prices:
   - retailer: The Vitamin Shoppe
-    price_usd: 49.99            # Blue Raspberry, "120 Gummies", "$49.99"
+    price_usd: 49.99       # re-read 2026-12-10: $49.99 (one-time purchase); Shipping: In Stock; 120 gummies, 30 servings
     servings: 30
     url: https://www.vitaminshoppe.com/p/creatine-monohydrate-gummies-5-gm-blue-raspberry-120-gummies/gmd-17011
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 49.99 }
     rating:                     # "Rated 4.4 out of 5" from 81 reviews
       stars: 4.4
       count: 81

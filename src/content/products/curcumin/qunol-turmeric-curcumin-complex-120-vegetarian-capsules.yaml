@@ -31,10 +31,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 32.25            # vitacost.com: $32.25, 120 count, Add to cart shown, no out-of-stock notice
+    price_usd: 32.25       # re-read 2026-12-10: Regular $32.25 (Sale tag same); Add to cart max 12; 120 caps
     servings: 60
     url: https://www.vitacost.com/products/qunol-turmeric-curcumin-complex-120-vegetarian-capsules-500-mg-per-capsule-126268
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 32.25 }
     entered_by: claude
 
 # MISSING: certification. Certifier sites not checked. vitacost.com lists no third-party certification.

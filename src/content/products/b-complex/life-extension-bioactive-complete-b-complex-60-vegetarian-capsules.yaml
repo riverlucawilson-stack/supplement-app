@@ -24,10 +24,12 @@ dose:
 
 prices:
   - retailer: Life Extension
-    price_usd: 9.00             # 60 vegetarian capsules (30 servings); page shows regular price 9.00 and "$0.15 / count | 30 Day Supply"
+    price_usd: 9           # re-read 2026-12-10: Reg. Price: $9.00; Sign in to see your SALE price!; 60 vegetarian capsules; 4.8; 1035 Revi
     servings: 30
     url: https://www.lifeextension.com/vitamins-supplements/item01945/bioactive-complete-b-complex
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 9 }
     entered_by: claude
     rating:
       stars: 4.8

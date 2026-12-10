@@ -23,10 +23,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 24.71            # vitacost.com: $24.71, 60 count, Add to cart shown, no out-of-stock notice
+    price_usd: 24.71       # re-read 2026-12-10: Regular $24.71; Add to cart max 12; 60 veggie caps
     servings: 30
     url: https://www.vitacost.com/products/doctor-s-best-curcumin-phytosome-60-veggie-caps-500-mg-per-capsule-23084
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 24.71 }
     entered_by: claude
 
 # MISSING: certification. Certifier sites not checked. vitacost.com lists no third-party certification.

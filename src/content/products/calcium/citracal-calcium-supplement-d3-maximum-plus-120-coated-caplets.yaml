@@ -29,10 +29,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 13.01            # vitacost.com: $13.01; Add to cart shown, no stock label either way
+    price_usd: 13.01       # re-read 2026-10-27: "Regular price $13.01" "Sale price $13.01"; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/citracal-calcium-supplement-d3-maximum-plus-120-coated-caplets-108822
-    date_checked: 2026-11-05
+    date_checked: 2026-10-27
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 13.01 }
     entered_by: claude
 
 # MISSING: certification. Certifier sites not checked. Brand/retailer claims not recorded.

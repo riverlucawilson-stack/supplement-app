@@ -30,10 +30,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 15.85            # vitacost.com: $15.85, 60 capsules (30 servings), Add to cart shown, no out-of-stock notice
+    price_usd: 15.85       # re-read 2026-12-10: "Regular price $15.85" "Sale price $15.85" 40%off; Add to cart
     servings: 30
     url: https://www.vitacost.com/products/vitacost-probiotic-15-35-with-nutraflora-fos-60-vegetarian-capsules-158781
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 15.85 }
     entered_by: claude
     # MISSING: rating. The page shows only a star breakdown (174 ratings), no stated average.
 

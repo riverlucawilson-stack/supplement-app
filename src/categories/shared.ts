@@ -26,6 +26,11 @@ export const priceSchema = z.strictObject({
   url: z.url(),
   date_checked: date,
   rating: ratingSchema.optional(),
+  // Earlier readings of this same listing (same url), oldest first. Shown on the
+  // product page as price history; never used in the cost formula.
+  history: z
+    .array(z.strictObject({ date: date, price_usd: z.number().positive() }))
+    .optional(),
   entered_by: enteredBy,
 });
 

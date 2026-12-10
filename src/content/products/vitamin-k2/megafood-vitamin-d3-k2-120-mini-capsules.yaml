@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 37.99            # vitacost.com: "Regular price $37.99"
+    price_usd: 37.99       # re-read 2026-12-10: "Regular price $37.99" "Sale price $37.99"; Add to cart
     servings: 120
     url: https://www.vitacost.com/products/megafood-vitamin-d3-k2-120-mini-capsules-103333
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 37.99 }
     entered_by: claude
 
 # MISSING: certifications. Not checked on any certifier's own site.

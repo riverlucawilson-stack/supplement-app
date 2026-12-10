@@ -22,10 +22,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 16.11            # vitacost.com: "Regular price $16.11"
+    price_usd: 16.11       # re-read 2026-12-10: "Regular price $16.11" "Sale price $16.11"; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/naturesplus-source-of-life-garden-vitamin-k2-60-vegan-capsules-24625
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 16.11 }
     entered_by: claude
 
 # MISSING: certifications. Not checked on any certifier's own site.

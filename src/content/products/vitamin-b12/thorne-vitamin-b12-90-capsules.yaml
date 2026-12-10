@@ -15,10 +15,12 @@ dose:
 
 prices:
   - retailer: Thorne
-    price_usd: 34.00            # thorne.com: "$34" for 90 capsules
+    price_usd: 34          # re-read 2026-12-10: "$34 /90 Capsule(s)"; Add to Cart
     servings: 90
     url: https://www.thorne.com/products/dp/vitamin-b12-90
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 34 }
     entered_by: claude
 
 # MISSING/CHECK: NSF Certified for Sport. The thorne.com product page says "NSF Certified for Sport" but gives no

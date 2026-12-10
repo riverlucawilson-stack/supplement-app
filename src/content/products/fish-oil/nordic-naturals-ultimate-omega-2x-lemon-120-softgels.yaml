@@ -26,16 +26,20 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 83.26            # regular and sale both $83.26; 120 count
+    price_usd: 83.26       # re-read 2026-12-10: Regular $83.26 (Sale tag same); Add to cart max 12; 120 soft gels
     servings: 60
     url: https://www.vitacost.com/products/nordic-naturals-ultimate-omega-2x-lemon-120-soft-gels-1-075-mg-per-softgel-73701
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 83.26 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 45.01            # regular and sale both $45.01; 60 count (30 servings; Key info says "60 count")
+    price_usd: 45.01       # re-read 2026-12-10: Regular $45.01 (Sale tag same); Add to cart max 12; 60 softgels, 30 servings
     servings: 30
     url: https://www.vitacost.com/products/nordic-naturals-ultimate-omega-2x-lemon-60-softgels-1-075-mg-per-softgel-65085
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 45.01 }
     entered_by: claude
 
 # MISSING: certification. No IFOS report found. certifications.nutrasource.ca brand page for Nordic Naturals

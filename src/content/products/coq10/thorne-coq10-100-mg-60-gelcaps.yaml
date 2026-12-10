@@ -17,10 +17,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 53.00            # vitacost.com: sale price $53.00 (regular price also $53.00), 60 gelcaps
+    price_usd: 53          # re-read 2026-12-10: Regular price $53.00; Sale price $53.00; Maximum of 6
     servings: 60
     url: https://www.vitacost.com/thorne-coq10-formerly-q-best-100
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 53 }
     entered_by: claude
     # MISSING: rating. Page shows a star breakdown (214 reviews) but no average, so none recorded.
 # NOT ADDED (auditor FIX): Walmart's main price block showed no price; $53.00 appeared only in a

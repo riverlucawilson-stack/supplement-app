@@ -30,10 +30,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 10.31            # vitacost.com: $10.31; Add to cart shown, no stock label either way
+    price_usd: 10.31       # re-read 2026-12-10: Regular price $10.31; Sale price $10.31; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/viactiv-calcium-bone-strengthening-max-formula-rich-caramel-60-soft-chews-139283
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 10.31 }
     entered_by: claude
 
 # MISSING: certification. Certifier sites not checked.

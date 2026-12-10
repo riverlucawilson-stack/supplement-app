@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 15.46            # vitacost.com: $15.46 (regular and sale price shown the same), 150 softgels
+    price_usd: 16.17       # re-read 2026-12-10: "Regular price $16.17" "Sale price $16.17"; Add to cart
     servings: 150
     url: https://www.vitacost.com/products/nature-s-bounty-vitamin-d3-125-mcg-5-000-iu-150-rapid-release-softgels-32101
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 15.46 }
     entered_by: claude
   # MISSING: second price. naturesbounty.com page (https://naturesbounty.com/products/vitamin-d3-5000-iu-150-rapid-release-softgels)
   # shows only a 0.00 placeholder price. Rite Aid URL given (https://www.riteaid.com/shop/natures-bounty-vitamin-d-maximum-strength-5000-iu-softgels-150-softgels-0349525)

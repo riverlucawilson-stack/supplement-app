@@ -22,19 +22,23 @@ photos:
 
 prices:
   - retailer: iHerb
-    price_usd: 18.99            # iHerb: "Unflavored, 12.7oz (360 g)", "$18.99"
+    price_usd: 18.99       # re-read 2026-12-10: $18.99; In stock; 12.7 oz (360 g), 72 servings; Saved $0.00 (0% off)
     servings: 72
     url: https://www.iherb.com/pr/c4-cellucor-creatin-cor-performance-creatine-unflavored-12-69-oz-360-g/77551
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 18.99 }
     rating:                     # iHerb: "4.8" average, "172" reviews
       stars: 4.8
       count: 172
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 18.99            # Vitacost: "Unflavored, 12.7oz (360 g)", "Regular price $18.99"
+    price_usd: 18.99       # re-read 2026-12-10: Regular price $18.99; Sale price $18.99; Add to cart
     servings: 72
     url: https://www.vitacost.com/cellucor-cor-performance-creatine-unflavored-72-servings
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 18.99 }
     entered_by: claude
 # Not added: cellucor.com lists "72 Servings / Unflavored" at $18.99 but out of
 # stock. Target's page showed no price.

@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 28.19            # Vitacost: regular price, 180 tablets
+    price_usd: 28.19       # re-read 2026-12-10: "Regular price $28.19" "Sale price $28.19"; Add to cart
     servings: 180
     url: https://www.vitacost.com/products/solgar-ester-c-plus-vitamin-c-1-000-mg-180-tablets-71040
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 28.19 }
     entered_by: claude
     # MISSING: rating. Page shows a star distribution but states no average, so none entered.
 

@@ -16,17 +16,14 @@ dose:
   servings_per_container: 80
 
 prices:
-  - retailer: MuscleTech
-    price_usd: 22.99            # .js: "Platinum 100% Creatine - Unflavored", $22.99, 400 g (only size)
-    servings: 80
-    url: https://www.muscletech.com/products/platinum-100-creatine
-    date_checked: 2026-10-20
-    entered_by: claude
+  # Removed 2026-12-10 (container size changed): MuscleTech https://www.muscletech.com/products/platinum-100-creatine — page said: Unflavored 1 Scoop (5 g) Approx. 90 servings; Sale Price $22.99; Regular not listed; Add to cart
   - retailer: iHerb
-    price_usd: 23.19            # iHerb: "Unflavored, 14.11 oz (400 g)", "$23.19"
+    price_usd: 23.19       # re-read 2026-12-10: $23.19 (one-time purchase), $0.29 per serving; In stock; Approx. 80 per container
     servings: 80
     url: https://www.iherb.com/pr/muscletech-essential-series-platinum-100-creatine-unflavored-14-11-oz-400-g/74271
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 23.19 }
     rating:                     # iHerb: 4.7, "18,545 Reviews"
       stars: 4.7
       count: 18545

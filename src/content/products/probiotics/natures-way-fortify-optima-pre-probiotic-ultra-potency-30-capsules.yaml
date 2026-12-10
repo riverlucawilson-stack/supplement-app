@@ -32,10 +32,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 44.99            # vitacost.com: $44.99, 30 count, Add to cart shown, no out-of-stock notice
+    price_usd: 44.99       # re-read 2026-12-10: "Regular price $44.99" "Sale price $44.99"; Add to cart
     servings: 30
     url: https://www.vitacost.com/natures-way-primadophilus-optima-colon-support
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 44.99 }
     entered_by: claude
     # MISSING: rating. The page shows only a star breakdown (14 ratings), no stated average.
 

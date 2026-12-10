@@ -15,19 +15,23 @@ dose:
 
 prices:
   - retailer: 1st Phorm
-    price_usd: 39.99            # .js: "100 servings" variant, 3999 cents
+    price_usd: 39.99       # re-read 2026-12-10: 100 servings One-time purchase: $39.99; In stock
     servings: 100
     url: https://1stphorm.com/products/micronized-creatine-monohydrate/
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 29.99 }
     rating:                     # page: "Rated 4.9 out of 5 stars", "7,602 Reviews"
       stars: 4.9
       count: 7602
     entered_by: claude
   - retailer: 1st Phorm
-    price_usd: 29.99            # .js: "50 servings" variant, 2999 cents
+    price_usd: 29.99       # re-read 2026-12-10: 50 servings regular $29.99; In stock (available: true)
     servings: 50
     url: https://1stphorm.com/products/micronized-creatine-monohydrate/
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 29.99 }
     rating:                     # page: "Rated 4.9 out of 5 stars", "7,602 Reviews"
       stars: 4.9
       count: 7602

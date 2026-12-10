@@ -29,10 +29,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 12.89            # vitacost.com: $12.89, 30 count, Add to cart shown, no out-of-stock notice
+    price_usd: 12.89       # re-read 2026-12-10: "Regular price $12.89" "Sale price $12.89"; Add to cart
     servings: 30
     url: https://www.vitacost.com/products/olly-probiotic-prebiotic-peachy-peach-30-gummies-119170
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 12.89 }
     entered_by: claude
     # MISSING: rating. The page shows only a star breakdown (74 ratings), no stated average.
 

@@ -17,10 +17,12 @@ dose:
 
 prices:
   - retailer: Bucked Up
-    price_usd: 19.99            # page: Unflavored (Original) $19.99 one-time, 50 servings
+    price_usd: 19.99       # re-read 2026-12-10: Regular $19.99 (One Time Purchase); Subscribe & Save $16.99 - $18.69; Add to Cart
     servings: 50
     url: https://www.buckedup.com/creatine/creatine-monohydrate
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 19.99 }
     entered_by: claude
 # Walmart (https://www.walmart.com/ip/2398996898, 50 servings) showed no price for this item.
 # Brand page shows "Based on 54 reviews" but no average, so no rating entered.

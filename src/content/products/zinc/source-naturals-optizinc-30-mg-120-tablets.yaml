@@ -27,10 +27,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 10.85            # vitacost.com: sale price $10.85 (regular price also $10.85), 120 tablets
+    price_usd: 10.85       # re-read 2026-12-10: "Regular price $10.85" "Sale price $10.85"; Add to cart
     servings: 120
     url: https://www.vitacost.com/products/source-naturals-optizinc-120-tablets-106502
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 10.85 }
     entered_by: claude
     # MISSING: rating. Page shows 153 reviews as a star breakdown but states no average.
 

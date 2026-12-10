@@ -22,10 +22,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 17.70          # Vitacost page regular price
+    price_usd: 17.7        # re-read 2026-12-10: "Regular price $17.70" "Sale price $17.70"; Add to cart
     servings: 90
     url: https://www.vitacost.com/products/nature-made-vitamin-b12-1-000-mcg-90-softgels-145568
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 17.7 }
     entered_by: claude
     # MISSING: star rating. Page shows a star breakdown but states no average, so none entered.
 

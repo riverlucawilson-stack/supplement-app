@@ -16,10 +16,12 @@ dose:
 
 prices:
   - retailer: Thorne
-    price_usd: 23.00            # thorne.com: "$23" for 90 capsules
+    price_usd: 23          # re-read 2026-12-10: "$23 /90 Capsule(s)"; Add to Cart
     servings: 90
     url: https://thorne.com/products/dp/vit-c-w-flavonoids
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 23 }
     entered_by: claude
 
 # MISSING/CHECK: NSF Certified for Sport. Product page does not list it for this product; thorne.com NSF set page

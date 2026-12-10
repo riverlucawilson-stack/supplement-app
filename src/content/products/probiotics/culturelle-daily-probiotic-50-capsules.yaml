@@ -30,10 +30,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 34.86            # vitacost.com: $34.86, 50 count, Add to cart shown, no out-of-stock notice
+    price_usd: 34.86       # re-read 2026-12-10: "Regular price $34.86" "Sale price $34.86"; Add to cart
     servings: 50
     url: https://www.vitacost.com/products/culturelle-probiotics-digestive-daily-probiotic-50-once-daily-vegetarian-capsules-72683
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 34.86 }
     entered_by: claude
     # MISSING: rating. The page shows only a star breakdown (223 ratings), no stated average.
 

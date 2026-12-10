@@ -15,10 +15,12 @@ dose:
 
 prices:
   - retailer: Thorne
-    price_usd: 44.00            # thorne.com: "$44 /90 Scoop(s)"
+    price_usd: 44          # re-read 2026-12-09: Creatine - 90 Servings: $44 /90 Scoop(s)
     servings: 90
     url: https://www.thorne.com/products/dp/creatine
-    date_checked: 2026-10-20
+    date_checked: 2026-12-09
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 44 }
     entered_by: claude
 
 certifications:

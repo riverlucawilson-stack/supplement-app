@@ -25,10 +25,12 @@ dose:
 
 prices:
   - retailer: Beast Bites
-    price_usd: 24.99            # .js: "75 Gummies - Tub" / "1 Pack", $24.99
+    price_usd: 29.99       # re-read 2026-12-10: 75-Gummy Tub 1 Pack Regular $29.99 Sale $24.99; 15 servings; sale $24.99
     servings: 15
     url: https://getbeastbites.com/products/creatine-infused-gummies
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 24.99 }
     entered_by: claude
 # 150-gummy pouch (30 servings) was sold out and its price was inconsistent on the page, so it isn't listed.
 # Page shows "Excellent" with 788 reviews but no star average, so no rating.

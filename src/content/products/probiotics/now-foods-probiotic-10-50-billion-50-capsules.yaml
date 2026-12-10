@@ -30,10 +30,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 32.83            # vitacost.com: $32.83, 50 count, Add to cart shown, no out-of-stock notice
+    price_usd: 32.83       # re-read 2026-11-21: "Regular price $32.83" "Sale price $32.83" 20%off; Add to cart
     servings: 50
     url: https://www.vitacost.com/products/now-foods-probiotic-10-50-billion-50-veg-capsules-21131
-    date_checked: 2026-11-05
+    date_checked: 2026-11-21
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 32.83 }
     entered_by: claude
     # MISSING: rating. The page shows only a star breakdown (463 ratings), no stated average.
 

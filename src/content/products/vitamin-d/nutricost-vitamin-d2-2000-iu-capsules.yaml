@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 14.97            # vitacost.com: "Sale price $14.97"
+    price_usd: 14.97       # re-read 2026-12-10: "Regular price $14.97" "Sale price $14.97"; Add to cart
     servings: 240
     url: https://www.vitacost.com/products/nutricost-vitamin-d2-50-mcg-2-000-iu-240-capsules-147092
-    date_checked: 2026-10-24
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-24, price_usd: 14.97 }
     entered_by: claude
     # rating: page shows 19 reviews but no average, so no rating recorded.
 

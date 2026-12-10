@@ -7,7 +7,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { categoryOf, type Product } from '../categories';
 import { formLabels } from '../categories/shared';
 import { settings } from '../settings';
-import { allPrices, amountStated, bestPrice } from '../lib/pricing';
+import { allPrices, amountStated, bestPrice, lastChange } from '../lib/pricing';
 import { isCertificationCurrent, isPriceStale } from '../lib/staleness';
 import { usd } from '../lib/format';
 import { coaProblems, tierFor } from '../lib/tier';
@@ -179,7 +179,20 @@ const description = best
                     </a>
                   )}
                 </th>
-                <td class="r num" data-label="Price">{usd(m.price.price_usd)}</td>
+                <td class="r num" data-label="Price">
+                  {usd(m.price.price_usd)}
+                  {(() => {
+                    const c = lastChange(m.price);
+                    if (!c) return null;
+                    return (
+                      <span class={`was was-${c.direction}`}>
+                        {c.direction === 'same'
+                          ? `same as ${shortDate(c.date)}`
+                          : `${c.direction === 'up' ? '▲' : '▼'} ${usd(Math.abs(c.diff))} since ${shortDate(c.date)}`}
+                      </span>
+                    );
+                  })()}
+                </td>
                 <td class="r num" data-label="Servings">{m.price.servings}</td>
                 <td class="r num" data-label={category.referenceDose.short}><strong>{Number.isNaN(m.costPerReferenceDose) ? '—' : usd(m.costPerReferenceDose)}</strong></td>
                 <td data-label="Checked">
@@ -492,6 +505,22 @@ const description = best
 
   .list .r {
     text-align: right;
+  }
+
+  .was {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .was-up {
+    color: var(--warn);
+  }
+
+  .was-down {
+    color: var(--tier-a);
   }
 
   .rating {

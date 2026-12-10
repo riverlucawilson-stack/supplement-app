@@ -22,16 +22,20 @@ photos:
 
 prices:
   - retailer: NOW Foods
-    price_usd: 19.99            # nowfoods.com: 100 tablets $19.99 (SKU 1290)
+    price_usd: 19.99       # re-read 2026-12-10: 100 Tablets (50 servings, SKU 1290) $19.99; no sale pricing
     servings: 50
     url: https://www.nowfoods.com/products/supplements/magnesium-citrate-200-mg-tablets
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 19.99 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 13.46            # vitacost.com regular price, 100 tablets
+    price_usd: 13.46       # re-read 2026-12-10: Regular $13.46 (Sale tag same); Add to cart max 12; 100 tablets, 50 servings
     servings: 50
     url: https://www.vitacost.com/products/now-foods-magnesium-citrate-200-mg-100-tablets-116584
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 13.46 }
     entered_by: claude
 # Not entered: Vitacost 250-tablet page (https://www.vitacost.com/products/now-foods-magnesium-citrate-200-mg-250-tablets-691)
 # showed $19.99 vs $39.99 for 250 on nowfoods.com; different size, and the gap looks odd, so left for River to check.

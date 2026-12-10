@@ -32,10 +32,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 29.38            # regular and sale both $29.38
+    price_usd: 29.38       # re-read 2026-12-10: "Regular price $29.38" "Sale price $29.38"; Add to cart
     servings: 30                # 90 gummies at 3 per day
     url: https://www.vitacost.com/products/smartypants-men-s-plus-multi-omegas-raspberry-lemonade-90-gummies-149748
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 29.38 }
     entered_by: claude
 
 certifications: []              # MISSING: no certifier listing checked or found; only the Vitacost page was read

@@ -28,10 +28,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 32.25            # regular and sale both $32.25 (page shows a "Sale" label); 120 softgels
+    price_usd: 32.25       # re-read 2026-11-22: Regular $32.25 (20% off label, no other price); Add to cart max 12; 120 softgels, 60 servi
     servings: 60
     url: https://www.vitacost.com/products/life-extension-super-omega-3-epa-dha-fish-oil-sesame-lignans-olive-extract-120-enteric-coated-softgels-65704
-    date_checked: 2026-10-22
+    date_checked: 2026-11-22
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 32.25 }
     entered_by: claude
 
 # MISSING: certification. Both IFOS reports on certifications.nutrasource.ca are old, so not entered:

@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 20.25            # vitacost.com: "Regular price" $20.25 for 120 capsules
+    price_usd: 22.03       # re-read 2026-12-10: "Regular price $22.03" "Sale price $22.03"; Add to cart
     servings: 120
     url: https://www.vitacost.com/products/now-foods-mk-7-vitamin-k-2-100-mcg-120-veg-capsules-78992
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 20.25 }
     entered_by: claude
 
 # MISSING/CHECK: certification. Looked at nsfsport.com certified-products results (NOW not in brand list)

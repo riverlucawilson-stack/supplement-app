@@ -24,10 +24,12 @@ dose:
 
 prices:
   - retailer: Kroger
-    price_usd: 23.49            # kroger.com: $23.49, 220 ct; "Buy 1, Get 1 Free" sale noted but not used; pickup available, delivery unavailable
+    price_usd: 23.49       # re-read 2026-10-27: "$23.49"; Pickup available; Delivery unavailable
     servings: 220
     url: https://www.kroger.com/p/nature-made-calcium-with-vitamin-d3-600mg-tablets/0003160401212
-    date_checked: 2026-11-05
+    date_checked: 2026-10-27
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 23.49 }
     entered_by: claude
 
 # MISSING: certification. naturemade.com says "USP Verified" (brand claim, not recorded). usp.org's own listing would not load.

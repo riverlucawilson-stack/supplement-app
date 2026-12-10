@@ -22,10 +22,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 20.50            # Vitacost: regular price $20.50, 60 capsules
+    price_usd: 20.5        # re-read 2026-12-04: "Regular price $20.50" "Sale price $20.50"; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/pure-encapsulations-methylcobalamin-1-000-mcg-60-capsules-158058
-    date_checked: 2026-10-22
+    date_checked: 2026-12-04
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 20.5 }
     entered_by: claude
     # Page shows 5 reviews but no stated average, so no rating recorded.
 

@@ -31,10 +31,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 32.99            # vitacost.com: $32.99 (regular and sale price the same), 120 count, Add to cart shown, no out-of-stock notice. The 60-count is a separate listing at $17.92 (not entered).
+    price_usd: 32.99       # re-read 2026-12-10: 120 count $32.99 (listed as 40% off); Add to cart max 12
     servings: 60
     url: https://www.vitacost.com/vitacost-root2-turmeric-ext-curcumin-c3-complex-featuring-bioperine-1160-mg-per-serving-120-capsules
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 32.99 }
     entered_by: claude
 
 # MISSING: certification. Certifier sites not checked. vitacost.com lists none ("Guaranteed Authentic" is a retailer badge).

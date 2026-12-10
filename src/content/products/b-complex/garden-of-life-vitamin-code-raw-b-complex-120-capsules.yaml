@@ -22,10 +22,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 28.69            # 120 capsules (60 count listed at $16.79)
+    price_usd: 28.69       # re-read 2026-12-10: "Regular price $28.69" "Sale price $28.69"; Add to cart
     servings: 60
     url: https://www.vitacost.com/products/garden-of-life-vitamin-code-raw-b-complex-120-vegan-capsules-46039
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 28.69 }
     entered_by: claude
 
 certifications: []              # MISSING: not checked on a certifier's site for this product (nsfsport "b complex" search showed no Garden of Life listing)

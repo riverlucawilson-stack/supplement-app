@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 31.50            # vitacost.com regular price (sale price shown is the same)
+    price_usd: 31.5        # re-read 2026-12-10: Regular $31.50 (Sale tag same); Add to cart max 12; 90 caps, 30 servings
     servings: 30
     url: https://www.vitacost.com/products/life-extension-neuro-mag-magnesium-l-threonate-90-vegetarian-capsules-48-mg-per-capsule-40244
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 31.5 }
     entered_by: claude
 # MISSING: second price. lifeextension.com did not turn up in WebSearch; fredmeyer.com page showed no price.
 

@@ -28,10 +28,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 33.35            # vitacost.com: $33.35, 120 count, Add to cart shown, no out-of-stock notice
+    price_usd: 36.37       # re-read 2026-12-10: Regular $36.37 (Sale label same); Add to cart max 12; 120 caps
     servings: 120
     url: https://www.vitacost.com/products/now-foods-turmeric-curcumin-120-veg-capsules-665-mg-per-capsule-13441
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 33.35 }
     entered_by: claude
 
 # MISSING: certification. Certifier sites not checked. vitacost.com says "GMP Quality Assured": brand claim only, not recorded.

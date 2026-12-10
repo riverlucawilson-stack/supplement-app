@@ -23,10 +23,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 42.00            # 120 capsules (60 count listed at $27.30)
+    price_usd: 42          # re-read 2026-12-10: "Regular price $42.00" "Sale price $42.00"; Add to cart
     servings: 120
     url: https://www.vitacost.com/products/pure-encapsulations-b-complex-plus-120-capsules-51822
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 42 }
     entered_by: claude
 
 certifications: []              # MISSING: not checked on a certifier's site for this product

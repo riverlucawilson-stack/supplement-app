@@ -22,16 +22,20 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 29.99            # "Creatine Monohydrate 500, 1.1 lbs (500 g)", "Sale price $29.99"
+    price_usd: 29.99       # re-read 2026-12-10: Regular price $29.99; Sale price $29.99; Add to cart
     servings: 100
     url: https://www.vitacost.com/products/mrm-nutrition-creatine-monohydrate-500-1-1-lbs-500-g-115906
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 29.99 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 22.49            # "Creatine Monohydrate 325, 11.5 oz (325 g)", $22.49; facts: 65 servings
+    price_usd: 22.49       # re-read 2026-12-10: Regular price $22.49; Sale price $22.49; Add to cart
     servings: 65
     url: https://www.vitacost.com/products/mrm-nutrition-creatine-monohydrate-325-11-5-oz-325-g-149943
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 22.49 }
     entered_by: claude
 
 certifications: []              # not on NSF's creatine search; no program named on the pages

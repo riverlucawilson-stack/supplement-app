@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 8.49             # vitacost.com regular price, 60 tablets
+    price_usd: 8.49        # re-read 2026-12-10: Regular $8.49 (Sale tag same); Add to cart max 12; 60 tablets, 30 servings
     servings: 30
     url: https://www.vitacost.com/products/solgar-magnesium-citrate-60-tablets-200-mg-per-tablet-84119
-    date_checked: 2026-10-24
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-24, price_usd: 8.49 }
     entered_by: claude
     # Rating not entered: the page states no average (only a star distribution, 323 reviews).
 

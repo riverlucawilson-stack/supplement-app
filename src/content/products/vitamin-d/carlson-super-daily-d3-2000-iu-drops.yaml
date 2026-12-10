@@ -16,10 +16,12 @@ dose:
 
 prices:
   - retailer: Nutrition Headquarters
-    price_usd: 17.99            # nhc.com: $17.99 read from the page's price data; the visible price text on the page was blank, so River should check it
+    price_usd: 17.99       # re-read 2026-12-10: meta-product:price:amount 17.99; availability instock
     servings: 365
     url: https://www.nhc.com/products/super-daily-d3-2000-iu-vitamin-d-liquid-by-carlson-labs
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 17.99 }
     entered_by: claude
   # Not entered: smallflower.com shows $20.61 sale price (regular $22.91) for 10.3 mL, but the variant was marked sold out.
   # https://www.smallflower.com/products/carlson-super-daily-d3-2000-iu-drops-10_3-ml

@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 9.17             # vitacost: $9.17 (tagged Sale but equals regular price)
+    price_usd: 9.17        # re-read 2026-12-10: "Regular price $9.17" "Sale price $9.17"; Add to cart
     servings: 100
     url: https://www.vitacost.com/products/now-foods-c-1000-with-rose-hips-100-tablets-39672
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 9.17 }
     entered_by: claude
     # No rating entered: the page shows a star breakdown (1,768 ratings) but no average.
 

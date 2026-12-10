@@ -22,10 +22,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 6.69             # vitacost: $6.69 (sale price equals regular price)
+    price_usd: 6.69        # re-read 2026-12-10: "Regular price $6.69" "Sale price $6.69"; Add to cart
     servings: 100
     url: https://www.vitacost.com/products/nature-s-bounty-vitamin-c-500-mg-100-tablets-32095
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 6.69 }
     entered_by: claude
     # No rating entered: the page shows a star breakdown (44 reviews) but no average.
 

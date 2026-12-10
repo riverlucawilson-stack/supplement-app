@@ -25,10 +25,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 31.52            # regular and sale both $31.52; page does not state stock status (Add to cart shown)
+    price_usd: 31.52       # re-read 2026-12-10: "Regular price $31.52" "Sale price $31.52"; Add to cart
     servings: 20
     url: https://www.vitacost.com/products/orgain-grass-fed-whey-protein-powder-creamy-chocolate-fudge-1-82-lb-828-g-81281
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 31.52 }
     entered_by: claude
 # NOT ENTERED: orgain.com (https://orgain.com/products/grass-fed-whey-protein-powder, 2026-10-22) shows $39.99 and $33.99 and
 # "You save $9.00", which don't add up, so the one-time checkout price couldn't be confirmed.

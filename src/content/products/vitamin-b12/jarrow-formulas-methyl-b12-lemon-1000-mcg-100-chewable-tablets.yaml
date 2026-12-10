@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 11.92          # Vitacost page regular price
+    price_usd: 11.92       # re-read 2026-12-10: "Regular price $11.92" "Sale price $11.92"; Add to cart
     servings: 100
     url: https://www.vitacost.com/jarrow-formulas-energy-methyl-b-12-chewable-tablets-1000-mcg-100-tablets
-    date_checked: 2026-10-22
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 11.92 }
     entered_by: claude
     # MISSING: star rating. Page shows a star breakdown but states no average, so none entered.
 

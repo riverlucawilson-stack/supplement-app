@@ -33,10 +33,12 @@ prices:
     date_checked: 2026-10-20
     entered_by: claude
   - retailer: Walmart
-    price_usd: 49.98            # Walmart: "90 Count", Blue Raspberry, "$49.98"
+    price_usd: 49.98       # re-read 2026-12-10: Current price is $49.98; Add to cart; Sold and shipped by Create Wellness
     servings: 30                # CHECK: page gives 90 gummies and "1.5g ... per gummy"; 30 = 90 / 3-gummy label serving
     url: https://www.walmart.com/ip/Create-Wellness-Creatine-Monohydrate-Gummy-90-Count-Blue-Raspberry/8049418829
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 49.98 }
     rating:                     # Walmart: "4.9 out of 5 stars", "2,520 ratings"
       stars: 4.9
       count: 2520

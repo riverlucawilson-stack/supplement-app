@@ -27,10 +27,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 9.00             # vitacost.com: sale price $9.00 (regular price also $9.00), 30 lozenges
+    price_usd: 9           # re-read 2026-12-10: "Regular price $9.00" "Sale price $9.00"; Add to cart
     servings: 30
     url: https://www.vitacost.com/products/life-extension-enhanced-zinc-lozenges-peppermint-30-vegetarian-lozenges-18-75-mg-per-lozenge-87151
-    date_checked: 2026-11-05
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 9 }
     entered_by: claude
     # MISSING: rating. Page shows 150 ratings as a star breakdown but states no average.
 

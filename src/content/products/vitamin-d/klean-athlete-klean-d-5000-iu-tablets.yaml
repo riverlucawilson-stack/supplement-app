@@ -15,10 +15,12 @@ dose:
 
 prices:
   - retailer: Klean Athlete
-    price_usd: 17.50            # kleanathlete.com: $17.50, in stock, 100 tablets
+    price_usd: 17.5        # re-read 2026-12-10: "Retail Price $17.50" "Your Price $17.50"; In stock
     servings: 100
     url: https://www.kleanathlete.com/klean-d-trade-5000-iu.html
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 17.5 }
     entered_by: claude
   # MISSING: second retailer. Not fetched/read.
 

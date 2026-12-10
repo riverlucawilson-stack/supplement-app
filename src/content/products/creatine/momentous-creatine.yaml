@@ -14,16 +14,8 @@ dose:
   creatine_per_serving_g: 5     # alt text: "creatine monohydrate 5g"
   servings_per_container: 90    # alt text: "15.8oz/450g", "90 servings"
 
-prices:
-  - retailer: Momentous
-    price_usd: 42.99            # .js: "Creatine - 90 Servings", Unflavored variant, 4299 cents (one-time; subscriptions are lower)
-    servings: 90
-    url: https://www.livemomentous.com/products/creatine-monohydrate
-    date_checked: 2026-10-20
-    rating:                     # page: "Rated 4.8 out of 5 stars", "Based on 3,977 reviews"
-      stars: 4.8
-      count: 3977
-    entered_by: claude
+prices: []
+  # Removed 2026-12-10 (not buyable): Momentous https://www.livemomentous.com/products/creatine-monohydrate — page said: One-time $42.99; Estimated to be back in stock: Soon
 
 certifications:
   - program: NSF Certified for Sport

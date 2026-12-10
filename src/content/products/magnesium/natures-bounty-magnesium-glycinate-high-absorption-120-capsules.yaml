@@ -23,10 +23,12 @@ photos:
 
 prices:
   - retailer: Vitacost
-    price_usd: 26.06            # vitacost.com regular price, 120 capsules
+    price_usd: 28.15       # re-read 2026-12-07: Regular $28.15 (Sale tag same); Add to cart max 12; 120 caps, 60 servings
     servings: 60
     url: https://www.vitacost.com/products/nature-s-bounty-magnesium-glycinate-high-absorption-120-capsules-120-mg-per-capsule-151036
-    date_checked: 2026-10-24
+    date_checked: 2026-12-07
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-24, price_usd: 26.06 }
     entered_by: claude
     # Rating not entered: the page states no average (only a star distribution, 37 ratings).
 
