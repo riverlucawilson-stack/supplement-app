@@ -3,7 +3,7 @@
 category: ashwagandha
 entered_by: claude
 brand: Garden of Life
-name: mykind Organics Ashwagandha Stress & Mood   # Thrive Market title; Vitacost lists it as "Organics, Ashwagandha"
+name: mykind Organics Ashwagandha   # Vitacost lists it as "Organics, Ashwagandha"; Thrive Market's title adds "Stress & Mood", left out so the site doesn't repeat health wording in page titles
 form: tablet
 ashwagandha_type: root_extract  # panel: "Organic Ashwagandha Root Extract (30 mg Withanolides)"
 other_ingredients: [organic fermented ginger root (50 mg), probiotic blend (B. lactis Bl-04, L. acidophilus La-14, 4 mg), organic gum arabic, organic dextrose, organic tapioca maltodextrin, sunflower lecithin, palm oil, guar gum]
@@ -15,12 +15,21 @@ dose:
   # (30/600 would be 5%). CHECK: add 5 only if you're happy deriving it.
   servings_per_container: 60        # panel: servings per container 60
 
+photos:
+  product:
+    url: https://www.vitacost.com/cdn/shop/files/104_80a645c4-9819-4033-818e-4d4517a12af5.jpg?v=1781976047
+    source_url: https://www.vitacost.com/products/garden-of-life-organics-ashwagandha-60-vegan-tablets-600-mg-per-tablet-85255
+    date_checked: 2026-11-05
+    entered_by: claude
+
 prices:
   - retailer: Vitacost
-    price_usd: 19.59                # page: "$19.59", "60 Vegan Tablets"
+    price_usd: 19.59       # re-read 2026-12-10: Regular price $19.59 / Sale price $19.59; 60 tablets
     servings: 60
     url: https://www.vitacost.com/products/garden-of-life-organics-ashwagandha-60-vegan-tablets-600-mg-per-tablet-85255
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 19.59 }
     entered_by: claude
     # No rating: page shows a star breakdown but no overall average.
 # Thrive Market ($19.09, "Compare at $27.99") left out: it's a membership store and the page

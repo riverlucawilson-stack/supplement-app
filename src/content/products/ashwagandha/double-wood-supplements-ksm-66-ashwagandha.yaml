@@ -20,25 +20,31 @@ dose:
 
 prices:
   - retailer: Double Wood Supplements
-    price_usd: 19.95            # .js variant "One Bottle": $19.95 (120 capsules, 60 servings)
+    price_usd: 19.95       # re-read 2026-12-10: One Bottle - $ 19.95
     servings: 60
     url: https://doublewoodsupplements.com/products/ksm-66-ashwagandha-supplement
-    date_checked: 2026-10-21
-    rating:                     # page: 4.75/5 from 4 reviews
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 19.95 }
+    rating:                     # page: 4.75/5 from 4 reviews (read 2026-10-21; not re-read)
       stars: 4.75
       count: 4
     entered_by: claude
   - retailer: Double Wood Supplements
-    price_usd: 53.87            # .js variant "Triple Pack": $53.87 (3 bottles)
+    price_usd: 53.87       # re-read 2026-12-10: Triple Pack - $ 53.87
     servings: 180
     url: https://doublewoodsupplements.com/products/ksm-66-ashwagandha-supplement
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-11-05, price_usd: 53.87 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 20.18            # page: "KSM66® Ashwagandha, 120 Capsules (300 mg per Capsule)", $20.18
+    price_usd: 20.18       # re-read 2026-12-10: Regular price $20.18 / Sale price $20.18 15%off
     servings: 60
     url: https://www.vitacost.com/products/double-wood-supplements-ksm66-ashwagandha-120-capsules-300-mg-per-capsule-161498
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 20.18 }
     entered_by: claude
 # Also on the brand page: Double Pack $37.91.
 

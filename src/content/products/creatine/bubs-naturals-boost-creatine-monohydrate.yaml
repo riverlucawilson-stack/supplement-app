@@ -14,24 +14,37 @@ dose:
   creatine_per_serving_g: 5
   servings_per_container: 90    # Vitacost facts: "Servings Per Container: 90" (15.9 oz tub)
 
+photos:
+  product:
+    url: https://www.vitacost.com/cdn/shop/files/8_cf8b39de-94bc-4fef-b18c-ecb7e59b97ba.jpg?v=1781823684
+    source_url: https://www.vitacost.com/products/bubs-naturals-bubs-boost-creatine-monohydrate-unflavored-15-9-oz-450-g-159817
+    date_checked: 2026-11-05
+    entered_by: claude
+
 prices:
   - retailer: BUBS Naturals
-    price_usd: 43.00            # .js: "15.9oz Tub", 4300 cents
+    price_usd: 43          # re-read 2026-12-10: 15.9oz Tub (90 servings) Regular $43.00 Sale $34.40; First order $34.40 (20% off), then $3
     servings: 90
     url: https://www.bubsnaturals.com/collections/boosts/products/creatine-monohydrate
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 43 }
     entered_by: claude
   - retailer: BUBS Naturals
-    price_usd: 37.00            # .js: "30ct Travel Pack", 3700 cents (30 x 5 g packets)
+    price_usd: 37          # re-read 2026-12-10: 30ct Travel Pack Regular $37.00 Sale $29.60; add-to-cart shown
     servings: 30
     url: https://www.bubsnaturals.com/collections/boosts/products/creatine-monohydrate
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 37 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 43.00            # page: "Sale price $43.00", "15.9 oz (450 g)"
+    price_usd: 43          # re-read 2026-12-10: Regular price $43.00; Sale price $43.00; Add to cart
     servings: 90
     url: https://www.vitacost.com/products/bubs-naturals-bubs-boost-creatine-monohydrate-unflavored-15-9-oz-450-g-159817
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 43 }
     entered_by: claude
 # Brand page shows "108 reviews" but no average, so no rating entered.
 

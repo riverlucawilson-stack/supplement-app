@@ -17,18 +17,14 @@ dose:
   servings_per_container: 60        # panel: "Servings per container: 60 Servings"
 
 prices:
-  - retailer: Transparent Labs
-    price_usd: 19.99                # .js: "60 Servings" variant, 1999 cents
-    servings: 60
-    url: https://www.transparentlabs.com/products/ksm-66-ashwagandha
-    date_checked: 2026-10-21
-    entered_by: claude
-    # No rating: page shows 126 reviews and a star breakdown but no printed average.
+  # Removed 2026-12-10 (not buyable): Transparent Labs https://www.transparentlabs.com/products/ksm-66-ashwagandha — page said: 60 Servings; Variant sold out or unavailable; 135 Reviews; metadata price 19.99 USD
   - retailer: The Vitamin Shoppe
-    price_usd: 19.99                # page: "$19.99 ($0.33/serving)", 60 Capsules
+    price_usd: 19.99       # re-read 2026-12-10: $19.99 ($0.33/serving); Shipping In Stock; No Ratings
     servings: 60
     url: https://www.vitaminshoppe.com/p/ksm-66-ashwagandha-600-mg-60-capsules/tpl-17909
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 19.99 }
     entered_by: claude
     # No rating: page says "No Ratings".
 

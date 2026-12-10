@@ -16,45 +16,62 @@ dose:
   # withanolides_percent left out: the label gives "Withanolides: 2.5 mg", not a percent.
   servings_per_container: 60        # Vitacost 60-count page: "Serving Per Container: 60"
 
+photos:
+  product:
+    url: https://www.vitacost.com/cdn/shop/files/70_e4723bdf-3752-4044-8919-4676a9194bf9.jpg?v=1781984020
+    source_url: https://www.vitacost.com/products/gaia-herbs-ashwagandha-root-60-liquid-phyto-caps-23832
+    date_checked: 2026-11-05
+    entered_by: claude
+
 prices:
   - retailer: Gaia Herbs
-    price_usd: 25.19                # .js: "60 ct" variant, 2519
+    price_usd: 25.19       # re-read 2026-12-10: Ashwagandha Root - 60 ct $25.19 available true
     servings: 60
     url: https://www.gaiaherbs.com/products/ashwagandha-root
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 25.19 }
     rating:                         # page: "4.9 out of 5 stars", "257 reviews"
       stars: 4.9
       count: 257
     entered_by: claude
   - retailer: Gaia Herbs
-    price_usd: 42.29                # .js: "120 ct" variant, 4229
+    price_usd: 42.29       # re-read 2026-12-10: Ashwagandha Root - 120 ct $42.29 available true
     servings: 120
     url: https://www.gaiaherbs.com/products/ashwagandha-root
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 42.29 }
     rating:
       stars: 4.9
       count: 257
     entered_by: claude
   - retailer: Gaia Herbs
-    price_usd: 52.49                # .js: "180 ct" variant, 5249
+    price_usd: 52.49       # re-read 2026-12-10: Ashwagandha Root - 180 ct $52.49 available true
     servings: 180
     url: https://www.gaiaherbs.com/products/ashwagandha-root
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 52.49 }
     rating:
       stars: 4.9
       count: 257
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 25.19                # page: "Gaia Herbs, Ashwagandha Root, 60 Liquid Phyto-Caps®", $25.19
+    price_usd: 25.19       # re-read 2026-12-10: Regular price $25.19 / Sale price $25.19; 60 count
     servings: 60
     url: https://www.vitacost.com/products/gaia-herbs-ashwagandha-root-60-liquid-phyto-caps-23832
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 25.19 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 42.29                # page: "... 120 Liquid Phyto-Caps® (350 mg Per cap)", $42.29
+    price_usd: 42.29       # re-read 2026-12-10: Regular price $42.29 / Sale price $42.29; 120 count
     servings: 120
     url: https://www.vitacost.com/gaia-herbs-ashwagandha-root-120-liquid-phyto-caps
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 42.29 }
     entered_by: claude
 # No Vitacost ratings: star breakdown shown but no average.
 

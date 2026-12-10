@@ -16,28 +16,36 @@ dose:
 
 prices:
   - retailer: Optimum Nutrition
-    price_usd: 22.99            # .js: "Unflavored / 50 Servings (100 Capsules)"
+    price_usd: 22.99       # re-read 2026-12-10: Unflavored / 50 Servings (100 Capsules) $22.99, compare_at null, available
     servings: 50
     url: https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-capsules
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 22.99 }
     entered_by: claude
   - retailer: Optimum Nutrition
-    price_usd: 39.99            # .js: "Unflavored / 100 Servings (200 Capsules)"
+    price_usd: 39.99       # re-read 2026-12-10: Unflavored / 100 Servings (200 Capsules) $39.99, compare_at null, available
     servings: 100
     url: https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-capsules
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 39.99 }
     entered_by: claude
   - retailer: Optimum Nutrition
-    price_usd: 57.49            # .js: "Unflavored / 150 Servings (300 Capsules)"
+    price_usd: 57.49       # re-read 2026-12-10: Unflavored / 150 Servings (300 Capsules) $57.49, compare_at null, available
     servings: 150
     url: https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-capsules
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 57.49 }
     entered_by: claude
   - retailer: iHerb
-    price_usd: 40.36            # iHerb: 200 count, "$40.36"
+    price_usd: 40.36       # re-read 2026-12-10: $40.36 for 200-capsule bottle; Saved $0.00; In stock
     servings: 100
     url: https://www.iherb.com/pr/optimum-nutrition-micronized-creatine-capsules-2-5-g-200-capsules/68618
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 40.36 }
     rating:                     # iHerb: 4.7, 6,237 ratings and reviews
       stars: 4.7
       count: 6237

@@ -16,19 +16,23 @@ dose:
 
 prices:
   - retailer: Bare Performance Nutrition
-    price_usd: 34.99            # .js: "60 Servings" variant
+    price_usd: 34.99       # re-read 2026-12-10: 60 Servings regular $34.99; Subscribe & Save $26.24; not marked sold out
     servings: 60
     url: https://www.bareperformancenutrition.com/products/creatine-monohydrate
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 34.99 }
     rating:                     # page: "Rated 4.9 out of 5 stars", "Based on 3,349 reviews"
       stars: 4.9
       count: 3349
     entered_by: claude
   - retailer: Bare Performance Nutrition
-    price_usd: 19.99            # .js: "30 Servings" variant
+    price_usd: 19.99       # re-read 2026-12-10: 30 Servings regular $19.99; Subscribe & Save $14.99; not marked sold out
     servings: 30
     url: https://www.bareperformancenutrition.com/products/creatine-monohydrate
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 19.99 }
     rating:                     # page: "Rated 4.9 out of 5 stars", "Based on 3,349 reviews"
       stars: 4.9
       count: 3349

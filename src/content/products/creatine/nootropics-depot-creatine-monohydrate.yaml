@@ -15,10 +15,12 @@ dose:
 
 prices:
   - retailer: Nootropics Depot
-    price_usd: 34.99            # page: "500 Grams", "Now: $34.99" (only size offered)
+    price_usd: 34.99       # re-read 2026-12-10: Now: $34.99; Order within to ship today; (21 Reviews)
     servings: 100
     url: https://nootropicsdepot.com/creatine-monohydrate-200-mesh-powder/
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 34.99 }
     entered_by: claude
 
 certifications: []              # no third-party certification program named

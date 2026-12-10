@@ -16,12 +16,21 @@ dose:
   # CHECK: Vitacost's "Key info" box says "Total servings 60 count", which is the gummy
   # count, not servings. The panel's 30 servings is used.
 
+photos:
+  product:
+    url: https://www.vitacost.com/cdn/shop/files/104_631b84a2-5d84-4acd-af8f-8316e07e95c0.jpg?v=1786492086
+    source_url: https://www.vitacost.com/products/goli-nutrition-ashwagandha-gummies-60-gummies-104633
+    date_checked: 2026-11-05
+    entered_by: claude
+
 prices:
   - retailer: Vitacost
-    price_usd: 14.98                # page: "$14.98", "60 Gummies"
+    price_usd: 14.98       # re-read 2026-12-10: Regular price $14.98 / Sale price $14.98 20%off; 60 gummies, 30 servings
     servings: 30
     url: https://www.vitacost.com/products/goli-nutrition-ashwagandha-gummies-60-gummies-104633
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 14.98 }
     entered_by: claude
     # No rating: the page shows a star breakdown (618 reviews) but no overall average.
 # Walmart 5-pack page (walmart.com/ip/472126646) showed "Price ... Not Available", out of stock.

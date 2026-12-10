@@ -16,16 +16,9 @@ dose:
   withanolides_percent: 4           # label alt text: "standardized to 4% withanolides"
   servings_per_container: 60        # label alt text: 60 servings
 
-prices:
-  - retailer: Momentous
-    price_usd: 24.99                # .js: one variant, price 2499, one-time purchase (60 capsules)
-    servings: 60
-    url: https://www.livemomentous.com/products/ashwagandha
-    date_checked: 2026-10-21
-    rating:                         # page: "4.8 out of 5 stars", "based on 199 reviews"
-      stars: 4.8
-      count: 199
-    entered_by: claude
+prices: []
+  # Removed 2026-12-10 (not buyable): Momentous https://www.livemomentous.com/products/ashwagandha — page said: $24.99 One-Time Purchase; Estimated to be back in stock: Soon; Rated 4.8 out of 5 stars, Based on 202 reviews
+
 # The rendered product page showed garbled option prices ($14.99, $29.99, etc.) and
 # "out of stock"; the .js data showed one variant at $24.99, available. Only the .js price is used.
 

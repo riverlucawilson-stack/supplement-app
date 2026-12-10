@@ -22,10 +22,12 @@ dose:
 
 prices:
   - retailer: Sports Basement
-    price_usd: 49.99            # "Creatine Chews (150 Count)", "49.99 USD", "Each Creatine Chew packs 1g of pure Creapure® creatine"
+    price_usd: 49.99       # re-read 2026-12-10: Price $49.99 USD (og:price metadata); Creatine Chews (150 Count)
     servings: 30                # CHECK: 150 chews / 5-chew label serving; page names "The Momentous Standard" but no brand field
     url: https://sportsbasement.com/products/creatine-chews-150-ct
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 49.99 }
     entered_by: claude
 # livemomentous.com product page showed no price as text; iHerb is robots-blocked.
 

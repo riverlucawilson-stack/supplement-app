@@ -21,19 +21,23 @@ dose:
 
 prices:
   - retailer: BulkSupplements.com
-    price_usd: 24.97            # .js variant "Powder / 250 Grams (8.8 oz)": $24.97
+    price_usd: 24.97       # re-read 2026-12-10: Powder / 250 Grams (8.8 oz) 2497 available true (.js); page: Sale price $24.97 USD
     servings: 417
     url: https://bulksupplements.com/products/ashwagandha-extract-powder
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 24.97 }
     rating:                     # page: 4.8 out of 5 from 599 reviews
       stars: 4.8
       count: 599
     entered_by: claude
   - retailer: BulkSupplements.com
-    price_usd: 46.97            # .js variant "Powder / 1 Kilogram (2.2 lbs)": $46.97
+    price_usd: 46.97       # re-read 2026-12-10: Powder / 1 Kilogram (2.2 lbs) 4697 available true (.js)
     servings: 1666              # CHECK: 1000 g ÷ 0.6 g, rounded down; label not seen
     url: https://bulksupplements.com/products/ashwagandha-extract-powder
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 46.97 }
     entered_by: claude
 # Other sizes on the same page: 100 g $21.97, 500 g $33.97, 5 kg $215.97, and
 # a 240-capsule variant at $24.96 (SuppCo: 1 capsule = 600 mg, 240 servings).

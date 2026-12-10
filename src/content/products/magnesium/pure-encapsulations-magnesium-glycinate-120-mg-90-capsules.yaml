@@ -1,0 +1,48 @@
+# Looked up by Claude on 2026-10-22. Every entry marked entered_by: claude
+# still needs River's check against its link. Size chosen: 90 capsules.
+category: magnesium
+entered_by: claude              # label info from vitacost.com
+brand: Pure Encapsulations
+name: Magnesium (Glycinate)
+form: capsule
+magnesium_form: glycinate       # vitacost.com: "Magnesium (as magnesium glycinate)"
+other_ingredients: [vegetarian capsule (cellulose, water), ascorbyl palmitate]   # vitacost.com
+
+dose:
+  units_per_serving: 1          # vitacost.com: serving size 1 capsule
+  magnesium_per_serving_mg: 120 # vitacost.com: Magnesium 120 mg (elemental line)
+  servings_per_container: 90
+
+photos:
+  product:
+    url: https://www.vitacost.com/cdn/shop/files/8_acf7a958-1daa-4424-beb4-ce799a29602b.jpg?v=1781930019
+    source_url: https://www.vitacost.com/products/pure-encapsulations-magnesium-glycinate-90-capsules-120-mg-per-capsule-145681
+    date_checked: 2026-11-05
+    entered_by: claude
+
+prices:
+  - retailer: Vitacost
+    price_usd: 27          # re-read 2026-12-10: Regular $27.00 (Sale tag same); Add to cart max 12; 90 capsules
+    servings: 90
+    url: https://www.vitacost.com/products/pure-encapsulations-magnesium-glycinate-90-capsules-120-mg-per-capsule-145681
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 27 }
+    entered_by: claude
+  - retailer: Vitacost (360 capsules)
+    price_usd: 87          # re-read 2026-12-10: Regular $87.00 (Sale tag same); Add to cart max 12; 360 capsules
+    servings: 360
+    url: https://www.vitacost.com/products/pure-encapsulations-magnesium-glycinate-360-capsules-120-mg-per-capsule-51827
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-22, price_usd: 89.61 }
+    entered_by: claude
+
+# MISSING: certification. WebSearch of nsfsport.com and sport.wetestyoutrust.com found no listing for this product.
+certifications: []
+
+# MISSING: COA. None on the Vitacost pages; no brand page fetched.
+coas: []
+
+flags: []
+notes: ""

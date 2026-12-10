@@ -19,10 +19,12 @@ dose:
 
 prices:
   - retailer: H-E-B
-    price_usd: 19.98            # H-E-B: "7.3 oz", "$19.98 each", "40 servings per container"
+    price_usd: 19.98       # re-read 2026-12-10: $19.98 each ($2.74/oz); 7.3 oz, 40 servings per container
     servings: 40
     url: https://www.heb.com/product-detail/bloom-creatine-monohydrate-unflavored-7-3-oz/14952011
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 19.98 }
     entered_by: claude
   # Not added: bloomnu.com lists $19.99 but doesn't state the container size or servings.
 

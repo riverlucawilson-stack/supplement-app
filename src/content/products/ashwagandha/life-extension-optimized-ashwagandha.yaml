@@ -17,21 +17,32 @@ dose:
   servings_per_container: 60        # 60 capsules, 1 per serving (Vitacost: "Total servings 60 count").
                                     # CHECK: no page showed "Servings Per Container" from the panel.
 
+photos:
+  product:
+    url: https://www.vitacost.com/cdn/shop/files/117_0a9c3bb1-9197-4c2f-a8fe-2e71bf98f348.jpg?v=1781991895
+    source_url: https://www.vitacost.com/products/life-extension-optimized-ashwagandha-60-vegetarian-capsules-125-mg-per-capsule-16416
+    date_checked: 2026-11-05
+    entered_by: claude
+
 prices:
   - retailer: Life Extension
-    price_usd: 7.50                 # page: 60 vegetarian capsules, $7.50 one-time purchase
+    price_usd: 7.5         # re-read 2026-12-10: SALE: $7.50; AutoShip Price: $6.75; 60 vegetarian capsules; 326 Reviews
     servings: 60
     url: https://www.lifeextension.com/vitamins-supplements/item00888/optimized-ashwagandha-extract
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 7.5 }
     rating:                         # page: 4.7 stars, 326 reviews
       stars: 4.7
       count: 326
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 7.50                 # page: "Life Extension, Optimized Ashwagandha, 60 Vegetarian Capsules", $7.50
+    price_usd: 7.5         # re-read 2026-12-10: Regular price $7.50 / Sale price $7.50; Total servings 60 count
     servings: 60
     url: https://www.vitacost.com/products/life-extension-optimized-ashwagandha-60-vegetarian-capsules-125-mg-per-capsule-16416
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 7.5 }
     entered_by: claude
 
 # Not listed in NSF Certified for Sport (nsfsport.com keyword search "ashwagandha", 2026-10-21).

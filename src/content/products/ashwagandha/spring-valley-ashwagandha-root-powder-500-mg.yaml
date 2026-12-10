@@ -18,10 +18,12 @@ dose:
 
 prices:
   - retailer: Walmart
-    price_usd: 8.94                 # page: "$8.94" single bottle, "14.9¢/count", 60 count
+    price_usd: 8.94        # re-read 2026-12-10: Spring Valley Organic Ashwagandha Root Vegetarian Capsules, 500 mg, 60 Count; $8.94; 4.7 o
     servings: 60
     url: https://www.walmart.com/ip/528758997
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 8.94 }
     rating:                         # page: 4.7 out of 5, 995 ratings
       stars: 4.7
       count: 995

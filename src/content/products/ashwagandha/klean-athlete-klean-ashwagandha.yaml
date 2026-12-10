@@ -17,10 +17,12 @@ dose:
 
 prices:
   - retailer: Klean Athlete
-    price_usd: 32.00              # page: "$32.00", SKU KA202849-60 (only size, 60 servings)
+    price_usd: 32          # re-read 2026-12-10: Retail Price $32.00; Your Price $32.00; availability in stock; Servings Per Container 60
     servings: 60
     url: https://www.kleanathlete.com/klean-ashwagandha.html
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 32 }
     entered_by: claude
 # Not added: shop.kleanathlete.com/ashwagandha/15016477.html showed "USD 21.92 (WAS: $24.35)"
 # for the same 60-serving product. It conflicts with the main site; check which store is current.

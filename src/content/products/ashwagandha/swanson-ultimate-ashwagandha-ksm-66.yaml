@@ -19,10 +19,12 @@ dose:
 
 prices:
   - retailer: Swanson
-    price_usd: 14.29            # page: 60 Vegan Caps, one-time $14.29 (only size)
+    price_usd: 14.29       # re-read 2026-12-10: $14.29 ($0.24/serving); 60 Vegan Caps; Rating: 4.6 stars (122 reviews)
     servings: 60
     url: https://www.swansonvitamins.com/p/swanson-ultra-ultimate-ashwagandha-ksm-66-250-mg-60-veg-caps-swu1003
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 14.29 }
     rating:                     # page: 4.6 stars from 122 reviews
       stars: 4.6
       count: 122

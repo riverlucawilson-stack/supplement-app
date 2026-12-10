@@ -16,37 +16,54 @@ dose:
                                     # (Vitacost still shows "min. 2.5%": older label? CHECK)
   servings_per_container: 90        # 90-capsule bottle, 1 capsule per serving (Vitacost: 90)
 
+photos:
+  product:
+    url: https://www.vitacost.com/cdn/shop/files/103_d6ac23e5-fd18-4e7a-af3b-7c35d85f1b24.jpg?v=1788574573
+    source_url: https://www.vitacost.com/now-ashwagandha
+    date_checked: 2026-11-05
+    entered_by: claude
+
 prices:
   - retailer: NOW Foods
-    price_usd: 9.99                 # page: 30 veg capsules, $9.99, SKU 4595
+    price_usd: 9.99        # re-read 2026-12-10: 30 Veg Capsules $ 9.99
     servings: 30
     url: https://www.nowfoods.com/products/supplements/ashwagandha-450-mg-veg-capsules
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 9.99 }
     entered_by: claude
   - retailer: NOW Foods
-    price_usd: 19.99                # page: 90 veg capsules, $19.99, SKU 4603
+    price_usd: 19.99       # re-read 2026-12-10: 90 Veg Capsules $ 19.99
     servings: 90
     url: https://www.nowfoods.com/products/supplements/ashwagandha-450-mg-veg-capsules
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 19.99 }
     entered_by: claude
   - retailer: NOW Foods
-    price_usd: 34.99                # page: 180 veg capsules, $34.99, SKU 4593
+    price_usd: 34.99       # re-read 2026-12-10: 180 Veg Capsules $ 34.99
     servings: 180
     url: https://www.nowfoods.com/products/supplements/ashwagandha-450-mg-veg-capsules
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 34.99 }
     entered_by: claude
   # Not added: 120 veg capsules, $21.99, marked "in stores only".
   - retailer: Vitacost
-    price_usd: 9.85                 # page: "NOW Foods, Ashwagandha, Standardized Extract, 450 mg, 90 Veg Capsules", $9.85
+    price_usd: 11.01       # re-read 2026-12-10: Regular price $11.01 / Sale price $11.01; 450 mg | 90 count
     servings: 90
     url: https://www.vitacost.com/now-ashwagandha
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 9.85 }
     entered_by: claude
   - retailer: Vitacost
-    price_usd: 17.15                # page: "... 450 mg, 180 Veg Capsules", $17.15
+    price_usd: 19.28       # re-read 2026-12-10: Regular price $19.28 / Sale price $19.28; 180 count
     servings: 180
     url: https://www.vitacost.com/products/now-foods-standardized-extract-ashwagandha-450-mg-180-veg-capsules-78203
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 17.15 }
     entered_by: claude
 # No ratings: nowfoods.com shows none in text; Vitacost shows a breakdown but no average.
 

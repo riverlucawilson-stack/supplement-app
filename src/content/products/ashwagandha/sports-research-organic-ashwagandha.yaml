@@ -20,10 +20,12 @@ dose:
 
 prices:
   - retailer: Sports Research
-    price_usd: 32.95            # page: "600 MG / 90 Organic Veggie Capsules", one-time purchase $32.95 (only size)
+    price_usd: 32.95       # re-read 2026-12-10: 600 MG / 90 Organic Veggie Capsules; one-time purchase $32.95; availability in_stock
     servings: 90
     url: https://www.sportsresearch.com/products/organic-ashwagandha
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 32.95 }
     entered_by: claude
 
 certifications: []

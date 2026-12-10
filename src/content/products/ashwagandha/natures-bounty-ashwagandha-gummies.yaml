@@ -16,16 +16,20 @@ dose:
 
 prices:
   - retailer: ShopRite
-    price_usd: 11.99                # page: "$11.99 was $23.99", "60 Gummies" (sale price)
+    price_usd: 23.99       # re-read 2026-12-10: $11.99 was $23.99; 60 Gummies; sale $11.99
     servings: 30
     url: https://www.shoprite.com/sm/planning/rsid/588/product/natures-bounty-ashwagandha-herbal-health-mixed-berry-flavored-gummies-dietary-supplement-60-count-id-00074312012242
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 11.99 }
     entered_by: claude
   - retailer: Kroger
-    price_usd: 28.99                # page: "$28.99", "60 ct"
+    price_usd: 28.99       # re-read 2026-12-10: $28.99 $0.48/each; Pickup Available; Delivery Unavailable; 60 ct; Buy 1, Get 1 Free
     servings: 30
     url: https://www.kroger.com/p/p/0007431201224
-    date_checked: 2026-10-21
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-21, price_usd: 28.99 }
     rating:                         # page: rating 4.34, 67 reviews
       stars: 4.34
       count: 67

@@ -15,10 +15,12 @@ dose:
 
 prices:
   - retailer: Vitacost
-    price_usd: 48.99            # Vitacost: "1 lb (450 g)", $48.99
+    price_usd: 48.99       # re-read 2026-12-10: Regular price $48.99; Sale price $48.99; Add to cart
     servings: 90
     url: https://www.vitacost.com/products/designs-for-health-designs-for-sport-creatine-monohydrate-1-lb-450-g-149258
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 48.99 }
     # No rating: the page shows 9 reviews but doesn't print an average.
     entered_by: claude
 

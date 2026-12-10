@@ -15,10 +15,12 @@ dose:
 
 prices:
   - retailer: Sports Research
-    price_usd: 17.95            # page: "Unflavored / 5 G MICRONIZED CREATINE | 10.58 OZ", "One-Time Purchase$17.95"
+    price_usd: 17.95       # re-read 2026-12-10: $17.95 one-time purchase, 10.58 oz; in stock (metadata)
     servings: 60
     url: https://www.sportsresearch.com/products/creatine-monohydrate
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 17.95 }
     entered_by: claude
 
 # NOT ADDED, NEEDS YOUR CALL: NSF Certified for Sport lists Sports Research

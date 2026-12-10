@@ -17,16 +17,20 @@ prices:
   # CHECK: the page has no structured price data. Each price below sits in the
   # same block as the image labelled with that size. Sale prices shown.
   - retailer: ATHLEAN-X
-    price_usd: 38.99            # "450g (90 Days)" block: "$43.99", "$38.99" SALE PRICE
+    price_usd: 43.99       # re-read 2026-12-10: 90 Servings (450g) Regular $43.99, Sale $38.99, Subscribe $35.99; Add To Cart; sale $38.99
     servings: 90
     url: https://athleanx.com/athleanrx/creatine
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 38.99 }
     entered_by: claude
   - retailer: ATHLEAN-X
-    price_usd: 17.99            # "150g (30 Days)" block: "$19.99", "$17.99" SALE PRICE
+    price_usd: 19.99       # re-read 2026-12-10: 30 Servings (150g) Regular $19.99, Sale $17.99, Subscribe $15.99; Add To Cart; sale $17.99
     servings: 30
     url: https://athleanx.com/athleanrx/creatine
-    date_checked: 2026-10-20
+    date_checked: 2026-12-10
+    history:                    # earlier readings of this same listing
+      - { date: 2026-10-20, price_usd: 17.99 }
     entered_by: claude
 # Page shows a 4.8 average but no review count, so no rating entered.
 
