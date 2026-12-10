@@ -21,7 +21,7 @@ prices:
     url: https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-capsules
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-20, price_usd: 57.49 }
+      - { date: 2026-10-20, price_usd: 22.99 }
     entered_by: claude
   - retailer: Optimum Nutrition
     price_usd: 39.99       # re-read 2026-12-10: Unflavored / 100 Servings (200 Capsules) $39.99, compare_at null, available
@@ -29,7 +29,7 @@ prices:
     url: https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-capsules
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-20, price_usd: 57.49 }
+      - { date: 2026-10-20, price_usd: 39.99 }
     entered_by: claude
   - retailer: Optimum Nutrition
     price_usd: 57.49       # re-read 2026-12-10: Unflavored / 150 Servings (300 Capsules) $57.49, compare_at null, available

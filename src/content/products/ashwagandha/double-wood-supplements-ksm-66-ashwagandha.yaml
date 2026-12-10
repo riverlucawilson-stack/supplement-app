@@ -25,7 +25,7 @@ prices:
     url: https://doublewoodsupplements.com/products/ksm-66-ashwagandha-supplement
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-11-05, price_usd: 53.87 }
+      - { date: 2026-11-05, price_usd: 19.95 }
     rating:                     # page: 4.75/5 from 4 reviews (read 2026-10-21; not re-read)
       stars: 4.75
       count: 4

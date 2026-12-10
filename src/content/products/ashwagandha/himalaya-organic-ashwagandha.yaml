@@ -30,7 +30,7 @@ prices:
     url: https://himalayausa.com/products/organic-ashwagandha
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-21, price_usd: 41.49 }
+      - { date: 2026-10-21, price_usd: 17.99 }
     entered_by: claude
   - retailer: Himalaya
     price_usd: 27.49       # re-read 2026-12-10: 60 Caplets Regular price $27.49; Quantity: In stock
@@ -38,7 +38,7 @@ prices:
     url: https://himalayausa.com/products/organic-ashwagandha
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-21, price_usd: 41.49 }
+      - { date: 2026-10-21, price_usd: 27.49 }
     entered_by: claude
   - retailer: Himalaya
     price_usd: 37.99       # re-read 2026-12-10: 90 Caplets Regular price $37.99; Quantity: In stock
@@ -46,7 +46,7 @@ prices:
     url: https://himalayausa.com/products/organic-ashwagandha
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-21, price_usd: 41.49 }
+      - { date: 2026-10-21, price_usd: 37.99 }
     entered_by: claude
   - retailer: Himalaya
     price_usd: 41.49       # re-read 2026-12-10: 60s Caplets - 2 Pack Regular price $41.49; Quantity: In stock

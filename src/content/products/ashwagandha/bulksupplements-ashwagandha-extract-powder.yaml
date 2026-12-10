@@ -26,7 +26,7 @@ prices:
     url: https://bulksupplements.com/products/ashwagandha-extract-powder
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-21, price_usd: 46.97 }
+      - { date: 2026-10-21, price_usd: 24.97 }
     rating:                     # page: 4.8 out of 5 from 599 reviews
       stars: 4.8
       count: 599

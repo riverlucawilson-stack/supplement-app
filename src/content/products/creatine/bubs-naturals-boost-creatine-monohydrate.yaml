@@ -28,7 +28,7 @@ prices:
     url: https://www.bubsnaturals.com/collections/boosts/products/creatine-monohydrate
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-20, price_usd: 37 }
+      - { date: 2026-10-20, price_usd: 43 }
     entered_by: claude
   - retailer: BUBS Naturals
     price_usd: 37          # re-read 2026-12-10: 30ct Travel Pack Regular $37.00 Sale $29.60; add-to-cart shown

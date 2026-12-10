@@ -21,7 +21,7 @@ prices:
     url: https://nutricost.com/products/nutricost-creatine-monohydrate-powder-500-grams
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-20, price_usd: 46.97 }
+      - { date: 2026-10-20, price_usd: 18.97 }
     entered_by: claude
   - retailer: Nutricost
     price_usd: 23.97       # re-read 2026-12-10: Unflavored / 500 G 2397, available true, compare_at null
@@ -29,7 +29,7 @@ prices:
     url: https://nutricost.com/products/nutricost-creatine-monohydrate-powder-500-grams
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-20, price_usd: 46.97 }
+      - { date: 2026-10-20, price_usd: 23.97 }
     entered_by: claude
   - retailer: Nutricost
     price_usd: 46.97       # re-read 2026-12-10: Unflavored / 1 KG 4697, available true, compare_at null

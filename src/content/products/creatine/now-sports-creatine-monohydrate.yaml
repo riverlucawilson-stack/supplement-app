@@ -33,7 +33,7 @@ prices:
     url: https://www.nowfoods.com/products/sports-nutrition/creatine-monohydrate-powder
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-20, price_usd: 41.24 }
+      - { date: 2026-10-20, price_usd: 24.74 }
     entered_by: claude
   - retailer: NOW Foods
     price_usd: 41.24       # re-read 2026-12-10: 35.2 oz (2.2 lbs.) about 200 servings: $41.24

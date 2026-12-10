@@ -26,7 +26,7 @@ prices:
     url: https://www.transparentlabs.com/products/creatine-hmb
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-20, price_usd: 89.99 }
+      - { date: 2026-10-20, price_usd: 49.99 }
     entered_by: claude            # page shows "3425 Reviews" but no average, so no rating
   - retailer: Transparent Labs
     price_usd: 89.99       # re-read 2026-12-10: 60sv variants $89.99, compare_at null; Unflavored/Blue Raspberry available, 3 flavors unav

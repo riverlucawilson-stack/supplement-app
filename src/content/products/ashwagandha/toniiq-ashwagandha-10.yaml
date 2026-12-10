@@ -39,7 +39,7 @@ prices:
     url: https://www.toniiq.com/products/ashwagandha
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-21, price_usd: 63.67 }
+      - { date: 2026-10-21, price_usd: 24.97 }
     rating:                     # page: 5.0 out of 5 stars, based on 2 reviews
       stars: 5.0
       count: 2

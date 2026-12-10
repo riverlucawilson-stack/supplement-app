@@ -21,7 +21,7 @@ prices:
     url: https://www.bareperformancenutrition.com/products/creatine-monohydrate
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-20, price_usd: 19.99 }
+      - { date: 2026-10-20, price_usd: 34.99 }
     rating:                     # page: "Rated 4.9 out of 5 stars", "Based on 3,349 reviews"
       stars: 4.9
       count: 3349

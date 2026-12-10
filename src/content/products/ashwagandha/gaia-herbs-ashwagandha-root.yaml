@@ -30,7 +30,7 @@ prices:
     url: https://www.gaiaherbs.com/products/ashwagandha-root
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-21, price_usd: 52.49 }
+      - { date: 2026-10-21, price_usd: 25.19 }
     rating:                         # page: "4.9 out of 5 stars", "257 reviews"
       stars: 4.9
       count: 257
@@ -41,7 +41,7 @@ prices:
     url: https://www.gaiaherbs.com/products/ashwagandha-root
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-21, price_usd: 52.49 }
+      - { date: 2026-10-21, price_usd: 42.29 }
     rating:
       stars: 4.9
       count: 257

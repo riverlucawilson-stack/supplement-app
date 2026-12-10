@@ -30,7 +30,7 @@ prices:
     url: https://www.nowfoods.com/products/supplements/ashwagandha-450-mg-veg-capsules
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-21, price_usd: 34.99 }
+      - { date: 2026-10-21, price_usd: 9.99 }
     entered_by: claude
   - retailer: NOW Foods
     price_usd: 19.99       # re-read 2026-12-10: 90 Veg Capsules $ 19.99
@@ -38,7 +38,7 @@ prices:
     url: https://www.nowfoods.com/products/supplements/ashwagandha-450-mg-veg-capsules
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-21, price_usd: 34.99 }
+      - { date: 2026-10-21, price_usd: 19.99 }
     entered_by: claude
   - retailer: NOW Foods
     price_usd: 34.99       # re-read 2026-12-10: 180 Veg Capsules $ 34.99

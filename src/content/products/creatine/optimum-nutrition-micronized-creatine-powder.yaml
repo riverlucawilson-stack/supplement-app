@@ -20,7 +20,7 @@ prices:
     url: https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-powder
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-20, price_usd: 53.99 }
+      - { date: 2026-10-20, price_usd: 20.49 }
     entered_by: claude
   - retailer: Optimum Nutrition
     price_usd: 31.99       # re-read 2026-12-10: Unflavored / 120 Servings (1.32 lb) $31.99, compare_at none, available
@@ -28,7 +28,7 @@ prices:
     url: https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-powder
     date_checked: 2026-12-10
     history:                    # earlier readings of this same listing
-      - { date: 2026-10-20, price_usd: 53.99 }
+      - { date: 2026-10-20, price_usd: 31.99 }
     entered_by: claude
   # Removed 2026-12-10 (not buyable): Optimum Nutrition https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-powder — page said: Unflavored / 240 Servings (2.64 lb) $53.99, available: No
   - retailer: iHerb
