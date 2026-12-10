@@ -7,14 +7,18 @@ Since 2026-10-21 River lets Claude make project decisions without asking; log ea
 Still River's: approving evidence/health text (delegated to Claude on 2026-10-24 for the current to-dos), and the first deploy (River approved 2026-10-24; needs River's Cloudflare login).
 
 ## IN PROGRESS
-- Nothing. Stage E is done; shift stopped 2026-11-05 (see Next up).
+- Nothing. Shift 7 (2026-12-10) done: price refresh, price history, installable app.
 
 ## WAITING ON RIVER
-1. Installable app (drafts/pwa-plan.md): A (installable only), B (installable + offline pages), or neither? I recommend A.
-2. Probiotics method (drafts/probiotics-method.md): built and published 2026-11-05 with cost per daily serving, strains, CFU, guarantee type and storage shown beside it. Say if you want B or C instead.
-3. Melatonin method (drafts/melatonin-method.md): published 2026-11-05 comparing by cost per daily serving with the labeled mg shown beside it (not price per mg, which ranks megadoses best). Say if you want B or C instead.
+- Nothing. On 2026-12-10 Claude settled the three open questions under River's "continue without authorization from me":
+  1. Installable app: option A built (manifest, icons, favicon; no offline pages, so prices are always live).
+  2. Probiotics and 3. melatonin keep the published method A (cost per daily serving). Say if you'd rather have B or C.
 
 ## Next up
+- [x] Price refresh 2026-12-10 (all 311 store prices re-read; see SESSION-LOG).
+- Prices still stale after the refresh: Target (robots rule blocks reads) and GNC (captcha) entries, plus 3 where availability was unclear. Find another store page for those products or re-check by hand.
+- 15 products lost their only price on 2026-12-10 (out of stock or unclear); look for a second store for each (`prices: []` with a `# Removed` comment).
+- Optional: a Cloudflare deploy hook for a daily rebuild, so "Stale" labels update without a push (needs River's Cloudflare login).
 - [x] Refresh 2026-11-05: Double Wood KSM-66 (no newer dated COA found; prices re-checked).
 - Supplement Facts panel (other thread's component) doesn't list other actives yet, e.g. OLLY melatonin's L-theanine and herbs show only in the summary line.
 - Retry USP Verified lookups (quality-supplements.org wouldn't load 2026-11-05), starting with Nature Made.

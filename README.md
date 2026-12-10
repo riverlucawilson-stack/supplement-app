@@ -101,6 +101,17 @@ Open the product's file and find its entry under `prices:`. Change `price_usd`, 
 the number of servings in **that store's** container. Never type a cost per gram: the
 site calculates it.
 
+Before you change the price, copy the old reading into `history:` (add the list if it
+isn't there yet), so the product page can show how the price moved:
+
+```yaml
+    history:
+      - { date: 2026-10-22, price_usd: 9.85 }
+```
+
+If the store no longer sells it, or shows two different prices for the same size, delete
+the whole entry and leave a `# Removed <date> (why): <url>` comment instead.
+
 To add a store, copy one `- retailer:` block and edit it.
 
 **Star ratings** are optional. If the store shows a review summary, add a `rating:` under
